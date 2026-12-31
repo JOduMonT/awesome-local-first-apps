@@ -36,8 +36,9 @@ function line(app) {
 	const limits = Object.entries(app.gates)
 		.filter(([g, r]) => !MUST.includes(g) && r.pass !== true)
 		.map(([g, r]) => `⚠️ ${SHORT[g]} ${r.pass === false ? 'no' : 'partial'}`);
-	const parts = [`\`${app.licence}\``, marks, ...limits, `[AlternativeTo](${app.alternativeto})`, `checked ${app.checked}${isStale(app.checked) ? ' (stale)' : ''}`];
-	return `- [${app.name}](${app.url}) - ${app.description.en} ${parts.join(' · ')}.`;
+	// One app per block: the name and description, then one fact per sub-line so it scans top to bottom.
+	const details = [app.licence, marks, limits.join(' · '), `[AlternativeTo](${app.alternativeto})`, `checked ${app.checked}${isStale(app.checked) ? ' (stale)' : ''}`];
+	return [`- [${app.name}](${app.url}) - ${app.description.en}`, ...details.filter(Boolean).map((d) => `  - ${d}`)].join('\n');
 }
 
 const used = data.categories.filter((c) => data.listed.some((a) => a.category === c.id));
@@ -59,7 +60,7 @@ for (const c of used) {
 
 if (data.not_listed?.length) {
 	out.push('## Not listed', '', 'Tools checked that fail a MUST gate.', '');
-	for (const n of data.not_listed) out.push(`- [${n.name}](${n.url}) - ${n.reason} [Proof](${n.proof}), checked ${n.checked}.`);
+	for (const n of data.not_listed) out.push(`- [${n.name}](${n.url}) - ${n.reason}`, `  - [Proof](${n.proof})`, `  - checked ${n.checked}`);
 	out.push('');
 }
 

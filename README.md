@@ -18,28 +18,59 @@ Every entry passes three MUST gates, each with a dated proof link: **G1 Portabil
 
 ## Notes and knowledge
 
-- [Obsidian](https://obsidian.md) - Notes in plain Markdown files on your own disk, with links, a graph and plugins. `Proprietary, free for all uses` · 🪟 🍎 🐧 🤖 📱 🧩 📚 🗣️ · [AlternativeTo](https://alternativeto.net/software/obsidian/about/) · checked 2026-12-31.
+- [Obsidian](https://obsidian.md) - Notes in plain Markdown files on your own disk, with links, a graph and plugins.
+  - Proprietary, free for all uses
+  - 🪟 🍎 🐧 🤖 📱 🧩 📚 🗣️
+  - [AlternativeTo](https://alternativeto.net/software/obsidian/about/)
+  - checked 2026-12-31
 
 ## Files and versions
 
-- [Git](https://git-scm.com) - Version control for any folder of files; every copy holds the full history. `GPL-2.0` · 🔓 🪟 🍎 🐧 🧩 🪶 · [AlternativeTo](https://alternativeto.net/software/git/about/) · checked 2026-12-31.
+- [Git](https://git-scm.com) - Version control for any folder of files; every copy holds the full history.
+  - GPL-2.0
+  - 🔓 🪟 🍎 🐧 🧩 🪶
+  - [AlternativeTo](https://alternativeto.net/software/git/about/)
+  - checked 2026-12-31
 
 ## Books and documents
 
-- [calibre](https://calibre-ebook.com) - E-book library manager that converts, edits and serves your books. `GPL-3.0` · 🔓 🪟 🍎 🐧 🧩 🗣️ · [AlternativeTo](https://alternativeto.net/software/calibre/about/) · checked 2026-12-31.
+- [calibre](https://calibre-ebook.com) - E-book library manager that converts, edits and serves your books.
+  - GPL-3.0
+  - 🔓 🪟 🍎 🐧 🧩 🗣️
+  - [AlternativeTo](https://alternativeto.net/software/calibre/about/)
+  - checked 2026-12-31
 
 ## Databases and tables
 
-- [NocoDB](https://nocodb.com) - Spreadsheet-style interface and REST API on top of your own SQL database. `Sustainable Use License (source available)` · 🌐 🔌 📚 👥 · ⚠️ G3a partial · ⚠️ G3b no · [AlternativeTo](https://alternativeto.net/software/nocodb/about/) · checked 2026-12-31.
+- [NocoDB](https://nocodb.com) - Spreadsheet-style interface and REST API on top of your own SQL database.
+  - Sustainable Use License (source available)
+  - 🌐 🔌 📚 👥
+  - ⚠️ G3a partial · ⚠️ G3b no
+  - [AlternativeTo](https://alternativeto.net/software/nocodb/about/)
+  - checked 2026-12-31
 
 ## Passwords
 
-- [Bitwarden](https://bitwarden.com) - Password manager with a full export, a CLI and an official self-hosted server. `GPL-3.0 / AGPL-3.0 (some parts under the Bitwarden License)` · 🔓 🪟 🍎 🐧 🤖 📱 🔌 📚 🔐 👥 🗣️ · ⚠️ G3b partial · [AlternativeTo](https://alternativeto.net/software/bitwarden--free-password-manager/about/) · checked 2026-12-31.
+- [Bitwarden](https://bitwarden.com) - Password manager with a full export, a CLI and an official self-hosted server.
+  - GPL-3.0 / AGPL-3.0 (some parts under the Bitwarden License)
+  - 🔓 🪟 🍎 🐧 🤖 📱 🔌 📚 🔐 👥 🗣️
+  - ⚠️ G3b partial
+  - [AlternativeTo](https://alternativeto.net/software/bitwarden--free-password-manager/about/)
+  - checked 2026-12-31
 
 ## Sync and network
 
-- [Syncthing](https://syncthing.net) - Syncs folders between your own devices, peer to peer, with no server. `MPL-2.0` · 🔓 🪟 🍎 🐧 🪶 🗣️ · [AlternativeTo](https://alternativeto.net/software/syncthing/about/) · checked 2026-12-31.
-- [Tailscale](https://tailscale.com) - Private network between your devices, so a self-hosted server never faces the internet. `BSD-3-Clause (clients); the coordination server is a paid service` · 🔓 🪟 🍎 🐧 🤖 📱 📚 👥 · ⚠️ G2 partial · [AlternativeTo](https://alternativeto.net/software/tailscale/about/) · checked 2026-12-31.
+- [Syncthing](https://syncthing.net) - Syncs folders between your own devices, peer to peer, with no server.
+  - MPL-2.0
+  - 🔓 🪟 🍎 🐧 🪶 🗣️
+  - [AlternativeTo](https://alternativeto.net/software/syncthing/about/)
+  - checked 2026-12-31
+- [Tailscale](https://tailscale.com) - Private network between your devices, so a self-hosted server never faces the internet.
+  - BSD-3-Clause (clients); the coordination server is a paid service
+  - 🔓 🪟 🍎 🐧 🤖 📱 📚 👥
+  - ⚠️ G2 partial
+  - [AlternativeTo](https://alternativeto.net/software/tailscale/about/)
+  - checked 2026-12-31
 
 ## Legend
 
