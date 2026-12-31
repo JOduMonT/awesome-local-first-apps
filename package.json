@@ -1,0 +1,12 @@
+{
+  "name": "awesome-local-first-apps",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-readme.mjs",
+    "check": "node scripts/build-readme.mjs --check"
+  },
+  "devDependencies": {
+    "yaml": "^2.8.1"
+  }
+}

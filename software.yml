@@ -1,0 +1,177 @@
+# Source of truth for the Awesome Local-First Apps list.
+# README.md and https://jodumont.com/en/local-first/ are built from this file.
+# Gates and badges are defined in CRITERIA.md. Edit here, then run `npm run build`.
+#
+# Gate results: true = passes, false = fails, partial = passes with a limit (say which in `note`).
+# Every gate needs a `proof` link to the project's own page (repo, docs, releases, licence).
+
+categories:
+  - id: notes
+    en: Notes and knowledge
+    fr: Notes et connaissances
+  - id: files
+    en: Files and versions
+    fr: Fichiers et versions
+  - id: books
+    en: Books and documents
+    fr: Livres et documents
+  - id: data
+    en: Databases and tables
+    fr: Bases de données et tableaux
+  - id: passwords
+    en: Passwords
+    fr: Mots de passe
+  - id: network
+    en: Sync and network
+    fr: Synchronisation et réseau
+
+listed:
+  - name: Obsidian
+    url: https://obsidian.md
+    category: notes
+    description:
+      en: Notes in plain Markdown files on your own disk, with links, a graph and plugins.
+      fr: Des notes en fichiers Markdown sur votre propre disque, avec des liens, un graphe et des extensions.
+    licence: Proprietary, free for all uses
+    open_source: false
+    repo: obsidianmd/obsidian-releases
+    alternativeto: https://alternativeto.net/software/obsidian/about/
+    platforms: [windows, macos, linux, android, ios]
+    badges: [ecosystem, ai-docs, french]
+    gates:
+      g1_portability: { pass: true, proof: https://obsidian.md/help/data-storage, note: Plain Markdown files in a folder you choose. }
+      g2_sovereignty: { pass: true, proof: https://obsidian.md/help/data-storage, note: No server needed; sync with any tool (Git, Syncthing) or the paid Obsidian Sync. }
+      g3a_build: { pass: true, proof: https://docs.obsidian.md, note: Public plugin and theme API. }
+      g3b_earn: { pass: true, proof: https://obsidian.md/license, note: Free for personal, commercial and non-profit use. }
+      g4_programmable: { pass: true, via: [cli, api], proof: https://obsidian.md/help/cli, note: Official CLI with create, read, append, move, rename and delete. }
+      g5_alive: { pass: true, last_release: 2026-12-22, proof: https://github.com/obsidianmd/obsidian-releases/releases }
+    checked: 2026-12-31
+
+  - name: Git
+    url: https://git-scm.com
+    category: files
+    description:
+      en: Version control for any folder of files; every copy holds the full history.
+      fr: Le contrôle de versions pour tout dossier de fichiers; chaque copie garde tout l’historique.
+    licence: GPL-2.0
+    open_source: true
+    repo: git/git
+    alternativeto: https://alternativeto.net/software/git/about/
+    platforms: [windows, macos, linux]
+    badges: [ecosystem, light]
+    gates:
+      g1_portability: { pass: true, proof: https://git-scm.com/book/en/v2/Git-Internals-Plumbing-and-Porcelain, note: Your files stay plain files; the history is an open, documented format. }
+      g2_sovereignty: { pass: true, proof: https://git-scm.com/book/en/v2/Git-on-the-Server-The-Protocols, note: No server needed; any machine over SSH can host a shared copy. }
+      g3a_build: { pass: true, proof: https://github.com/git/git/blob/master/COPYING }
+      g3b_earn: { pass: true, proof: https://github.com/git/git/blob/master/COPYING, note: GPL-2.0 allows commercial use. }
+      g4_programmable: { pass: true, via: [cli], proof: https://git-scm.com/docs }
+      g5_alive: { pass: true, last_release: 2026-12-25, proof: https://github.com/git/git/tags, note: Date of the latest commit; the project ships tags, not GitHub releases. }
+    checked: 2026-12-31
+
+  - name: calibre
+    url: https://calibre-ebook.com
+    category: books
+    description:
+      en: E-book library manager that converts, edits and serves your books.
+      fr: Gestionnaire de bibliothèque de livres numériques qui convertit, modifie et partage vos livres.
+    licence: GPL-3.0
+    open_source: true
+    repo: kovidgoyal/calibre
+    alternativeto: https://alternativeto.net/software/calibre/about/
+    platforms: [windows, macos, linux]
+    badges: [ecosystem, french]
+    gates:
+      g1_portability: { pass: true, proof: https://manual.calibre-ebook.com/faq.html, note: Books stay as files in folders; the catalogue is a SQLite file. }
+      g2_sovereignty: { pass: true, proof: https://manual.calibre-ebook.com/server.html, note: Desktop app, plus a content server you host yourself. }
+      g3a_build: { pass: true, proof: https://manual.calibre-ebook.com/creating_plugins.html, note: GPL-3.0 and a plugin system. }
+      g3b_earn: { pass: true, proof: https://github.com/kovidgoyal/calibre/blob/master/LICENSE, note: GPL-3.0 allows commercial use. }
+      g4_programmable: { pass: true, via: [cli], proof: https://manual.calibre-ebook.com/generated/en/calibredb.html, note: "calibredb: add, list, set_metadata, remove." }
+      g5_alive: { pass: true, last_release: 2026-12-18, proof: https://github.com/kovidgoyal/calibre/releases }
+    checked: 2026-12-31
+
+  - name: NocoDB
+    url: https://nocodb.com
+    category: data
+    description:
+      en: Spreadsheet-style interface and REST API on top of your own SQL database.
+      fr: Une interface de type tableur et une API REST par-dessus votre propre base de données SQL.
+    licence: Sustainable Use License (source available)
+    open_source: false
+    repo: nocodb/nocodb
+    alternativeto: https://alternativeto.net/software/nocodb/about/
+    platforms: [web]
+    badges: [mcp, ai-docs, teams]
+    gates:
+      g1_portability: { pass: true, proof: https://github.com/nocodb/nocodb, note: Your rows live in your own PostgreSQL, MySQL or SQLite database. }
+      g2_sovereignty: { pass: true, proof: https://github.com/nocodb/nocodb, note: Use the cloud or self-host it with Docker. }
+      g3a_build: { pass: partial, proof: https://github.com/nocodb/nocodb/blob/develop/LICENSE.md, note: Source available; you may change it for your own internal use. }
+      g3b_earn: { pass: false, proof: https://github.com/nocodb/nocodb/blob/develop/LICENSE.md, note: The Sustainable Use License limits use to internal business or non-commercial purposes. }
+      g4_programmable: { pass: true, via: [api, mcp], proof: https://nocodb.com/docs/product-docs/developer-resources/rest-apis, note: REST API with create, read, update and delete on records. }
+      g5_alive: { pass: true, last_release: 2026-12-18, proof: https://github.com/nocodb/nocodb/releases }
+    checked: 2026-12-31
+
+  - name: Bitwarden
+    url: https://bitwarden.com
+    category: passwords
+    description:
+      en: Password manager with a full export, a CLI and an official self-hosted server.
+      fr: Gestionnaire de mots de passe avec exportation complète, ligne de commande et serveur auto-hébergé officiel.
+    licence: GPL-3.0 / AGPL-3.0 (some parts under the Bitwarden License)
+    open_source: true
+    repo: bitwarden/clients
+    alternativeto: https://alternativeto.net/software/bitwarden--free-password-manager/about/
+    platforms: [windows, macos, linux, android, ios]
+    badges: [mcp, ai-docs, 2fa, teams, french]
+    gates:
+      g1_portability: { pass: true, proof: https://bitwarden.com/help/export-your-data/, note: Export the full vault to .json or .csv. }
+      g2_sovereignty: { pass: true, proof: https://bitwarden.com/help/install-on-premise-linux/, note: Use the cloud or the official self-hosted server. }
+      g3a_build: { pass: true, proof: https://github.com/bitwarden/clients/blob/main/LICENSE.txt }
+      g3b_earn: { pass: partial, proof: https://github.com/bitwarden/clients/blob/main/LICENSE.txt, note: GPL-3.0 code allows commercial use; the parts under the Bitwarden License do not. }
+      g4_programmable: { pass: true, via: [cli, api, mcp], proof: https://bitwarden.com/help/cli/, note: "bw create, get, edit, delete; official MCP server: github.com/bitwarden/mcp-server." }
+      g5_alive: { pass: true, last_release: 2026-12-29, proof: https://github.com/bitwarden/clients/releases }
+    checked: 2026-12-31
+
+  - name: Syncthing
+    url: https://syncthing.net
+    category: network
+    description:
+      en: Syncs folders between your own devices, peer to peer, with no server.
+      fr: Synchronise des dossiers entre vos propres appareils, de pair à pair, sans serveur.
+    licence: MPL-2.0
+    open_source: true
+    repo: syncthing/syncthing
+    alternativeto: https://alternativeto.net/software/syncthing/about/
+    platforms: [windows, macos, linux]
+    badges: [light, french]
+    gates:
+      g1_portability: { pass: true, proof: https://docs.syncthing.net/intro/getting-started.html, note: It syncs your plain files; it has no format of its own. }
+      g2_sovereignty: { pass: true, proof: https://docs.syncthing.net/intro/getting-started.html, note: Device to device; nothing needs to face the internet. }
+      g3a_build: { pass: true, proof: https://github.com/syncthing/syncthing/blob/main/LICENSE }
+      g3b_earn: { pass: true, proof: https://github.com/syncthing/syncthing/blob/main/LICENSE, note: MPL-2.0 allows commercial use. }
+      g4_programmable: { pass: true, via: [api, cli], proof: https://docs.syncthing.net/dev/rest.html, note: REST API to create, read, update and delete folders and devices. }
+      g5_alive: { pass: true, last_release: 2026-12-08, proof: https://github.com/syncthing/syncthing/releases }
+    checked: 2026-12-31
+
+  - name: Tailscale
+    url: https://tailscale.com
+    category: network
+    description:
+      en: Private network between your devices, so a self-hosted server never faces the internet.
+      fr: Un réseau privé entre vos appareils, pour qu’un serveur auto-hébergé ne soit jamais exposé à Internet.
+    licence: BSD-3-Clause (clients); the coordination server is a paid service
+    open_source: true
+    repo: tailscale/tailscale
+    alternativeto: https://alternativeto.net/software/tailscale/about/
+    platforms: [windows, macos, linux, android, ios]
+    badges: [ai-docs, teams]
+    gates:
+      g1_portability: { pass: true, proof: https://tailscale.com/api, note: Your access rules are one plain-text policy file you can read and write through the API. }
+      g2_sovereignty: { pass: partial, proof: https://github.com/juanfont/headscale, note: Coordination runs in Tailscale's cloud; Headscale is a community self-hosted replacement. }
+      g3a_build: { pass: true, proof: https://github.com/tailscale/tailscale/blob/main/LICENSE }
+      g3b_earn: { pass: true, proof: https://github.com/tailscale/tailscale/blob/main/LICENSE, note: BSD-3-Clause allows commercial use. }
+      g4_programmable: { pass: true, via: [api, cli], proof: https://tailscale.com/api, note: API for devices, keys and the policy file; full CLI. }
+      g5_alive: { pass: true, last_release: 2026-12-16, proof: https://github.com/tailscale/tailscale/releases }
+    checked: 2026-12-31
+
+# Tools that fail a MUST gate (G1, G4 or G5). One line and a proof link each.
+not_listed: []

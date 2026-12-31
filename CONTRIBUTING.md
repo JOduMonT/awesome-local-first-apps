@@ -1,0 +1,23 @@
+# Contributing
+
+Thanks for helping. Suggestions and corrections are welcome.
+
+## Suggest an app
+
+1. Check it against the gates in [CRITERIA.md](CRITERIA.md). It must pass the three MUST gates: G1 Portability, G4 Programmable and G5 Alive.
+2. Add it to `software.yml` under `listed`, with a proof link for every gate, the date you checked it, and its [AlternativeTo](https://alternativeto.net) page.
+3. Run `npm install` once, then `npm run build` to regenerate `README.md`.
+4. Open a pull request with both files.
+
+Not sure it passes? Open an issue with a link to the app, and we'll check it together.
+
+## Correct an entry
+
+Change the entry in `software.yml`, add the proof link, update `checked`, run `npm run build`, and open a pull request.
+
+## Rules
+
+- Proof links point to the project's own pages, not to reviews or blog posts.
+- No affiliate or tracking links.
+- Edit `software.yml`, never `README.md`: the README is generated, and the check fails if they differ.
+- Commits to `main` must be signed.
