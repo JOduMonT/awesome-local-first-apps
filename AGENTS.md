@@ -19,4 +19,4 @@ An awesome list of local-first apps. `software.yml` is the only source of truth.
 
 1. Candidates: the public GitHub star list "🏠 Local-First" on github.com/JOduMonT.
 2. Listed: `software.yml`, once a candidate passes the MUST gates.
-3. Mirror: an AlternativeTo list, updated by hand after each change (public, owner's yes each time).
+3. Mirror: the public [AlternativeTo list](https://alternativeto.net/lists/50763/local-first-apps/) matches `listed` 1:1. Update it by hand in the same session as each change, and add each app's `alternativeto` link here. An app with no AlternativeTo page yet is submitted there first, then mirrored once approved.

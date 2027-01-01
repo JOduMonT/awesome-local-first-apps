@@ -96,6 +96,7 @@ Every entry passes three MUST gates, each with a dated proof link: **G1 Portabil
   - 🪟 🍎 🐧 🤖 📱 🌐 🧩 📚 👥 🗣️
   - 🔌 MCP
   - ⚠️ G3a partial · ⚠️ G3b no
+  - [AlternativeTo](https://alternativeto.net/software/openbot-ai/about/)
   - checked 2027-01-01
 
 ## Publishing and comments
@@ -106,6 +107,7 @@ Every entry passes three MUST gates, each with a dated proof link: **G1 Portabil
   - 🌐 📚 👥
   - 🔌 API · CLI
   - ⚠️ G2 no · ⚠️ G3a partial · ⚠️ G3b partial
+  - [AlternativeTo](https://alternativeto.net/software/buttondown/about/)
   - checked 2027-01-01
 - [Garrul](https://garrul.com) - Comments for static sites and blogs, running as one Worker in your own Cloudflare account.
   - Replaces Disqus
@@ -119,24 +121,28 @@ Every entry passes three MUST gates, each with a dated proof link: **G1 Portabil
   - MIT
   - 🔓 🌐 🧩 📚 👥
   - 🔌 API
+  - [AlternativeTo](https://alternativeto.net/software/ghost/about/)
   - checked 2027-01-01
 - [Keila](https://www.keila.io) - Newsletter tool with sign-up forms, on your own server or on Keila's cloud.
   - Replaces Mailchimp, Brevo
   - AGPL-3.0 (the code for Keila's own cloud, in extra/, is excluded)
   - 🔓 🌐 🗣️
   - 🔌 API
+  - [AlternativeTo](https://alternativeto.net/software/keila/about/)
   - checked 2027-01-01
 - [listmonk](https://listmonk.app) - Self-hosted newsletter and mailing list manager in a single program, with PostgreSQL.
   - Replaces Substack, Mailchimp
   - AGPL-3.0
   - 🔓 🌐 📚 🪶 🔐 🗣️ 👥
   - 🔌 API · MCP
+  - [AlternativeTo](https://alternativeto.net/software/listmonk/about/)
   - checked 2027-01-01
 - [pendpost](https://pendpost.com) - Social media planner where your AI agent drafts and schedules posts, and nothing publishes until you approve it.
   - Replaces Buffer, Hootsuite, Later
   - MIT
   - 🔓 🪟 🍎 🐧 🌐 📚 🗣️
   - 🔌 API · CLI · MCP
+  - [AlternativeTo](https://alternativeto.net/software/pendpost/about/)
   - checked 2027-01-01
 
 ## Not listed

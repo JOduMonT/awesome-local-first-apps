@@ -204,6 +204,7 @@ listed:
     open_source: false
     repo: openbot-hub/openbot
     replaces: [Manus, Devin]
+    alternativeto: https://alternativeto.net/software/openbot-ai/about/
     icon: { file: icons/openbot.png, source: "https://openbot.run/apple-touch-icon.png" }
     platforms: [windows, macos, linux, android, ios, web]
     badges: [ecosystem, ai-docs, teams, multilingual]
@@ -226,6 +227,7 @@ listed:
     open_source: true
     repo: pendpost/pendpost
     replaces: [Buffer, Hootsuite, Later]
+    alternativeto: https://alternativeto.net/software/pendpost/about/
     icon: { file: icons/pendpost.svg, source: "https://pendpost.com/favicon.svg" }
     platforms: [windows, macos, linux, web]
     badges: [ai-docs, multilingual]
@@ -270,6 +272,7 @@ listed:
     open_source: true
     repo: TryGhost/Ghost
     replaces: [Substack, Medium, Patreon]
+    alternativeto: https://alternativeto.net/software/ghost/about/
     icon: { file: icons/ghost.svg, source: "https://github.com/TryGhost/Ghost/blob/main/clients/shade/src/assets/images/ghost-orb.svg" }
     platforms: [web]
     badges: [ecosystem, ai-docs, teams]
@@ -292,6 +295,7 @@ listed:
     open_source: true
     repo: knadh/listmonk
     replaces: [Substack, Mailchimp]
+    alternativeto: https://alternativeto.net/software/listmonk/about/
     icon: { file: icons/listmonk.png, source: "https://github.com/knadh/listmonk/blob/master/static/admin/assets/static/favicon.png" }
     platforms: [web]
     badges: [ai-docs, light, 2fa, multilingual, teams]
@@ -314,6 +318,7 @@ listed:
     open_source: true
     repo: pentacent/keila
     replaces: [Mailchimp, Brevo]
+    alternativeto: https://alternativeto.net/software/keila/about/
     icon: { file: icons/keila.svg, source: "https://github.com/pentacent/keila/blob/main/.github/assets/logo.svg" }
     platforms: [web]
     badges: [multilingual]
@@ -335,6 +340,7 @@ listed:
     licence: Proprietary, hosted service; free up to 100 subscribers
     open_source: false
     replaces: [Substack, Mailchimp, beehiiv]
+    alternativeto: https://alternativeto.net/software/buttondown/about/
     icon: { file: icons/buttondown.png, source: "https://static-assets.buttondown.com/images/icons/icon@192.png" }
     platforms: [web]
     badges: [ai-docs, teams]
