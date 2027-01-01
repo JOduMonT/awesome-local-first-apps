@@ -102,7 +102,7 @@ Every entry passes three MUST gates, each with a dated proof link: **G1 Portabil
 ## Publishing and comments
 
 - [Buttondown](https://buttondown.com) - Hosted newsletter service built around Markdown, a full export and a complete API.
-  - Replaces Substack, Mailchimp, beehiiv
+  - Replaces Substack (newsletter only), Mailchimp, beehiiv
   - Proprietary, hosted service; free up to 100 subscribers
   - 🌐 📚 👥
   - 🔌 API · CLI
@@ -131,7 +131,7 @@ Every entry passes three MUST gates, each with a dated proof link: **G1 Portabil
   - [AlternativeTo](https://alternativeto.net/software/keila/about/)
   - checked 2027-01-01
 - [listmonk](https://listmonk.app) - Self-hosted newsletter and mailing list manager in a single program, with PostgreSQL.
-  - Replaces Substack, Mailchimp
+  - Replaces Substack (newsletter only), Mailchimp
   - AGPL-3.0
   - 🔓 🌐 📚 🪶 🔐 🗣️ 👥
   - 🔌 API · MCP

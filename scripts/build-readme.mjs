@@ -19,6 +19,7 @@ for (const app of data.listed) {
 	for (const p of app.platforms ?? []) if (!PLATFORM[p]) errors.push(`${app.name}: unknown platform ${p}`);
 	for (const b of app.badges ?? []) if (!BADGE[b]) errors.push(`${app.name}: unknown badge ${b}`);
 	if (app.replaces !== undefined && !(Array.isArray(app.replaces) && app.replaces.every((r) => typeof r === 'string' && r.trim()))) errors.push(`${app.name}: replaces must be a list of product names`);
+	for (const [name, note] of Object.entries(app.replaces_note ?? {})) if (!app.replaces?.includes(name) || !note?.en || !note?.fr) errors.push(`${app.name}: replaces_note ${name} needs en and fr, and must be in replaces`);
 	if (app.icon !== undefined) errors.push(...checkIcon(app));
 	for (const v of app.gates?.g4_programmable?.via ?? []) if (!VIA[v]) errors.push(`${app.name}: unknown G4 via ${v} (use api, cli or mcp)`);
 }
@@ -61,7 +62,7 @@ function line(app) {
 		.filter(([g, r]) => !MUST.includes(g) && r.pass !== true)
 		.map(([g, r]) => `⚠️ ${SHORT[g]} ${r.pass === false ? 'no' : 'partial'}`);
 	// One app per block: the name and description, then one fact per sub-line so it scans top to bottom.
-	const replaces = app.replaces?.length ? `Replaces ${app.replaces.join(', ')}` : '';
+	const replaces = app.replaces?.length ? `Replaces ${app.replaces.map((r) => (app.replaces_note?.[r] ? `${r} (${app.replaces_note[r].en})` : r)).join(', ')}` : '';
 	const via = Object.keys(VIA).filter((v) => app.gates.g4_programmable.via?.includes(v));
 	const code = via.length ? `🔌 ${via.map((v) => VIA[v]).join(' · ')}` : '';
 	const details = [replaces, app.licence, marks, code, limits.join(' · '), app.alternativeto ? `[AlternativeTo](${app.alternativeto})` : '', `checked ${app.checked}${isStale(app.checked) ? ' (stale)' : ''}`];

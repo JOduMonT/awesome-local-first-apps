@@ -5,6 +5,7 @@
 # Gate results: true = passes, false = fails, partial = passes with a limit (say which in `note`).
 # Every gate needs a `proof` link to the project's own page (repo, docs, releases, licence).
 # `replaces` (optional): well-known products people leave for this app; it powers the "alternative to" search on the site.
+# `replaces_note` (optional): what the app covers when it replaces only part of a product, in en and fr, keyed by a name in `replaces`.
 # `icon` (optional): the app's official icon in icons/ (SVG or PNG, square), its `source` page, and a `credit` when the licence asks for one. Used only to identify the app.
 
 categories:
@@ -295,6 +296,7 @@ listed:
     open_source: true
     repo: knadh/listmonk
     replaces: [Substack, Mailchimp]
+    replaces_note: { Substack: { en: newsletter only, fr: infolettre seulement } }
     alternativeto: https://alternativeto.net/software/listmonk/about/
     icon: { file: icons/listmonk.png, source: "https://github.com/knadh/listmonk/blob/master/static/admin/assets/static/favicon.png" }
     platforms: [web]
@@ -340,6 +342,7 @@ listed:
     licence: Proprietary, hosted service; free up to 100 subscribers
     open_source: false
     replaces: [Substack, Mailchimp, beehiiv]
+    replaces_note: { Substack: { en: newsletter only, fr: infolettre seulement } }
     alternativeto: https://alternativeto.net/software/buttondown/about/
     icon: { file: icons/buttondown.png, source: "https://static-assets.buttondown.com/images/icons/icon@192.png" }
     platforms: [web]
