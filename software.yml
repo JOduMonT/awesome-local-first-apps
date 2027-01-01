@@ -260,5 +260,99 @@ listed:
       g5_alive: { pass: true, last_release: 2026-12-28, proof: https://github.com/KingPin/Garrul/releases }
     checked: 2027-01-01
 
-# Tools that fail a MUST gate (G1, G4 or G5). One line and a proof link each.
-not_listed: []
+  - name: Ghost
+    url: https://ghost.org
+    category: publishing
+    description:
+      en: Website, newsletter and paid memberships in one, on your own server or on Ghost's hosting.
+      fr: Un site web, une infolettre et des abonnements payants réunis, sur votre propre serveur ou chez Ghost.
+    licence: MIT
+    open_source: true
+    repo: TryGhost/Ghost
+    replaces: [Substack, Medium, Patreon]
+    icon: { file: icons/ghost.svg, source: "https://github.com/TryGhost/Ghost/blob/main/clients/shade/src/assets/images/ghost-orb.svg" }
+    platforms: [web]
+    badges: [ecosystem, ai-docs, teams]
+    gates:
+      g1_portability: { pass: true, proof: https://ghost.org/help/exports/, note: "Posts, pages and settings export as JSON, and members (with emails) as CSV." }
+      g2_sovereignty: { pass: true, proof: https://docs.ghost.org/hosting, note: "Self-host it or use Ghost(Pro). Self-hosted newsletters in bulk need a Mailgun account." }
+      g3a_build: { pass: true, proof: https://github.com/TryGhost/Ghost/blob/main/LICENSE, note: MIT, with themes and integrations. }
+      g3b_earn: { pass: true, proof: https://github.com/TryGhost/Ghost/blob/main/LICENSE, note: MIT allows commercial use. }
+      g4_programmable: { pass: true, via: [api], proof: https://docs.ghost.org/admin-api, note: "Admin API to create, read, update and delete posts and members. On Ghost(Pro), it needs the Publisher plan or higher." }
+      g5_alive: { pass: true, last_release: 2026-12-27, proof: https://github.com/TryGhost/Ghost/releases }
+    checked: 2027-01-01
+
+  - name: listmonk
+    url: https://listmonk.app
+    category: publishing
+    description:
+      en: Self-hosted newsletter and mailing list manager in a single program, with PostgreSQL.
+      fr: Un gestionnaire d’infolettres et de listes de diffusion auto-hébergé, en un seul programme, avec PostgreSQL.
+    licence: AGPL-3.0
+    open_source: true
+    repo: knadh/listmonk
+    replaces: [Substack, Mailchimp]
+    icon: { file: icons/listmonk.png, source: "https://github.com/knadh/listmonk/blob/master/static/admin/assets/static/favicon.png" }
+    platforms: [web]
+    badges: [ai-docs, light, 2fa, multilingual, teams]
+    gates:
+      g1_portability: { pass: true, proof: https://listmonk.app/docs/apis/subscribers/, note: "Subscribers (with emails) export as CSV; campaigns read out as JSON through the API, and everything sits in your own PostgreSQL database." }
+      g2_sovereignty: { pass: true, proof: https://listmonk.app/docs/installation/, note: Self-hosted as one binary or with Docker. }
+      g3a_build: { pass: true, proof: https://github.com/knadh/listmonk/blob/master/LICENSE }
+      g3b_earn: { pass: true, proof: https://github.com/knadh/listmonk/blob/master/LICENSE, note: AGPL-3.0 allows commercial use. }
+      g4_programmable: { pass: true, via: [api, mcp], proof: https://listmonk.app/docs/apis/campaigns/, note: "REST API to create, read, update and delete campaigns and subscribers; built-in MCP server (listmonk.app/docs/apis/mcp)." }
+      g5_alive: { pass: true, last_release: 2026-11-28, proof: https://github.com/knadh/listmonk/releases, note: "v7.0.0-beta.3; the latest stable version, v6.2.0, is from 2026-06-26." }
+    checked: 2027-01-01
+
+  - name: Keila
+    url: https://www.keila.io
+    category: publishing
+    description:
+      en: Newsletter tool with sign-up forms, on your own server or on Keila's cloud.
+      fr: Un outil d’infolettre avec formulaires d’inscription, sur votre propre serveur ou dans le nuage de Keila.
+    licence: AGPL-3.0 (the code for Keila's own cloud, in extra/, is excluded)
+    open_source: true
+    repo: pentacent/keila
+    replaces: [Mailchimp, Brevo]
+    icon: { file: icons/keila.svg, source: "https://github.com/pentacent/keila/blob/main/.github/assets/logo.svg" }
+    platforms: [web]
+    badges: [multilingual]
+    gates:
+      g1_portability: { pass: true, proof: https://github.com/pentacent/keila/blob/main/lib/keila_web/helpers/contacts_csv_export.ex, note: "Contacts (with emails) export as CSV; campaigns read out as JSON through the API." }
+      g2_sovereignty: { pass: true, proof: https://www.keila.io/docs/installation, note: Self-host it with Docker and PostgreSQL, or use Keila Cloud. }
+      g3a_build: { pass: true, proof: https://github.com/pentacent/keila/blob/main/LICENSE.md }
+      g3b_earn: { pass: true, proof: https://github.com/pentacent/keila/blob/main/LICENSE.md, note: "AGPL-3.0 allows commercial use, except for the code in extra/." }
+      g4_programmable: { pass: true, via: [api], proof: https://www.keila.io/docs/api/campaigns, note: "REST API to create, read, update and delete campaigns and contacts." }
+      g5_alive: { pass: true, last_release: 2026-11-04, proof: https://github.com/pentacent/keila/releases }
+    checked: 2027-01-01
+
+  - name: Buttondown
+    url: https://buttondown.com
+    category: publishing
+    description:
+      en: Hosted newsletter service built around Markdown, a full export and a complete API.
+      fr: Un service d’infolettre hébergé, axé sur le Markdown, une exportation et une API complètes.
+    licence: Proprietary, hosted service; free up to 100 subscribers
+    open_source: false
+    replaces: [Substack, Mailchimp, beehiiv]
+    icon: { file: icons/buttondown.png, source: "https://static-assets.buttondown.com/images/icons/icon@192.png" }
+    platforms: [web]
+    badges: [ai-docs, teams]
+    gates:
+      g1_portability: { pass: true, proof: https://docs.buttondown.com/data-exports-subscriber, note: "Subscribers (with emails) export as CSV, and every email as a Markdown file." }
+      g2_sovereignty: { pass: false, proof: https://buttondown.com/legal/terms, note: A hosted service only; no self-hosted version was found. }
+      g3a_build: { pass: partial, proof: https://docs.buttondown.com/api-introduction, note: "Closed source; you can build on its API and webhooks." }
+      g3b_earn: { pass: partial, proof: https://buttondown.com/llms.txt, note: "Closed source, but you can charge for your newsletter through Stripe, with no revenue share (paid plan)." }
+      g4_programmable: { pass: true, via: [api, cli], proof: https://docs.buttondown.com/api-introduction, note: "REST API to create, read, update and delete emails and subscribers, on every plan, plus an official CLI." }
+      g5_alive: { pass: true, last_release: 2026-12-10, proof: https://buttondown.com/changelog, note: Date of the latest changelog entry. }
+    checked: 2027-01-01
+
+# Tools that fail a MUST gate (G1, G4 or G5). One line (en and fr) and a proof link each.
+not_listed:
+  - name: Substack
+    url: https://substack.com
+    reason:
+      en: Passes G1 (posts and subscriber emails export), but fails G4, because its official AI connector is read-only and we found no official way to create, edit and delete posts from code.
+      fr: Réussit G1 (les articles et les adresses courriel des abonnés s’exportent), mais échoue à G4, car son connecteur IA officiel est en lecture seule et nous n’avons trouvé aucun moyen officiel de créer, modifier et supprimer des articles par code.
+    proof: https://support.substack.com/hc/en-us/articles/50834026608916-How-do-I-connect-my-Substack-to-an-AI-Assistant
+    checked: 2027-01-01

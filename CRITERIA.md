@@ -21,7 +21,7 @@ Open source is a badge, not a gate, so closed-source apps that keep your data in
 
 > If this tool closed tomorrow, could I leave with my content and my people?
 
-- ✅ Substack passes: its export gives every post (HTML and CSV) and the subscriber list with emails (CSV).
+- ✅ Substack passes this gate: its export gives every post (HTML and CSV) and the subscriber list with emails (CSV). It is still not listed, because it fails G4.
 - ❌ A LinkedIn newsletter fails: you can see your subscribers, but there is no documented export and no email addresses.
 
 ## Not listed

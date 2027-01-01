@@ -16,6 +16,7 @@ Every entry passes three MUST gates, each with a dated proof link: **G1 Portabil
 - [Sync and network](#sync-and-network)
 - [AI agents](#ai-agents)
 - [Publishing and comments](#publishing-and-comments)
+- [Not listed](#not-listed)
 - [Legend](#legend)
 
 ## Notes and knowledge
@@ -99,6 +100,13 @@ Every entry passes three MUST gates, each with a dated proof link: **G1 Portabil
 
 ## Publishing and comments
 
+- [Buttondown](https://buttondown.com) - Hosted newsletter service built around Markdown, a full export and a complete API.
+  - Replaces Substack, Mailchimp, beehiiv
+  - Proprietary, hosted service; free up to 100 subscribers
+  - 🌐 📚 👥
+  - 🔌 API · CLI
+  - ⚠️ G2 no · ⚠️ G3a partial · ⚠️ G3b partial
+  - checked 2027-01-01
 - [Garrul](https://garrul.com) - Comments for static sites and blogs, running as one Worker in your own Cloudflare account.
   - Replaces Disqus
   - Apache-2.0
@@ -106,11 +114,37 @@ Every entry passes three MUST gates, each with a dated proof link: **G1 Portabil
   - 🔌 API
   - ⚠️ G2 partial
   - checked 2027-01-01
+- [Ghost](https://ghost.org) - Website, newsletter and paid memberships in one, on your own server or on Ghost's hosting.
+  - Replaces Substack, Medium, Patreon
+  - MIT
+  - 🔓 🌐 🧩 📚 👥
+  - 🔌 API
+  - checked 2027-01-01
+- [Keila](https://www.keila.io) - Newsletter tool with sign-up forms, on your own server or on Keila's cloud.
+  - Replaces Mailchimp, Brevo
+  - AGPL-3.0 (the code for Keila's own cloud, in extra/, is excluded)
+  - 🔓 🌐 🗣️
+  - 🔌 API
+  - checked 2027-01-01
+- [listmonk](https://listmonk.app) - Self-hosted newsletter and mailing list manager in a single program, with PostgreSQL.
+  - Replaces Substack, Mailchimp
+  - AGPL-3.0
+  - 🔓 🌐 📚 🪶 🔐 🗣️ 👥
+  - 🔌 API · MCP
+  - checked 2027-01-01
 - [pendpost](https://pendpost.com) - Social media planner where your AI agent drafts and schedules posts, and nothing publishes until you approve it.
   - Replaces Buffer, Hootsuite, Later
   - MIT
   - 🔓 🪟 🍎 🐧 🌐 📚 🗣️
   - 🔌 API · CLI · MCP
+  - checked 2027-01-01
+
+## Not listed
+
+Tools checked that fail a MUST gate.
+
+- [Substack](https://substack.com) - Passes G1 (posts and subscriber emails export), but fails G4, because its official AI connector is read-only and we found no official way to create, edit and delete posts from code.
+  - [Proof](https://support.substack.com/hc/en-us/articles/50834026608916-How-do-I-connect-my-Substack-to-an-AI-Assistant)
   - checked 2027-01-01
 
 ## Legend

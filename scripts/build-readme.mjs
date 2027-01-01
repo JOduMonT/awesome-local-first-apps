@@ -23,6 +23,8 @@ for (const app of data.listed) {
 	for (const v of app.gates?.g4_programmable?.via ?? []) if (!VIA[v]) errors.push(`${app.name}: unknown G4 via ${v} (use api, cli or mcp)`);
 }
 
+for (const n of data.not_listed ?? []) if (!n.reason?.en || !n.reason?.fr || !n.proof || !n.checked) errors.push(`${n.name}: not_listed needs a reason (en and fr), a proof link and a checked date`);
+
 // Icons: a square SVG or PNG in icons/, with the page it came from. SVGs must be plain drawings (no scripts,
 // event handlers or outside links), because the site serves them as images from its own domain.
 function checkIcon(app) {
@@ -85,7 +87,7 @@ for (const c of used) {
 
 if (data.not_listed?.length) {
 	out.push('## Not listed', '', 'Tools checked that fail a MUST gate.', '');
-	for (const n of data.not_listed) out.push(`- [${n.name}](${n.url}) - ${n.reason}`, `  - [Proof](${n.proof})`, `  - checked ${n.checked}`);
+	for (const n of data.not_listed) out.push(`- [${n.name}](${n.url}) - ${n.reason.en}`, `  - [Proof](${n.proof})`, `  - checked ${n.checked}`);
 	out.push('');
 }
 

@@ -7,9 +7,13 @@ Each app's official icon, used only to identify the app on [jodumont.com/en/loca
 | App | File | Source | Credit |
 |---|---|---|---|
 | Bitwarden | [bitwarden.svg](bitwarden.svg) | [source](https://github.com/bitwarden/brand/blob/main/icons/icon.svg) |  |
+| Buttondown | [buttondown.png](buttondown.png) | [source](https://static-assets.buttondown.com/images/icons/icon@192.png) |  |
 | calibre | [calibre.svg](calibre.svg) | [source](https://github.com/kovidgoyal/calibre/blob/master/imgsrc/calibre.svg) |  |
 | Garrul | [garrul.png](garrul.png) | [source](https://garrul.com/assets/favicon-192x192.png) |  |
+| Ghost | [ghost.svg](ghost.svg) | [source](https://github.com/TryGhost/Ghost/blob/main/clients/shade/src/assets/images/ghost-orb.svg) |  |
 | Git | [git.svg](git.svg) | [source](https://git-scm.com/downloads/logos) | Git Logo by Jason Long, CC BY 3.0 |
+| Keila | [keila.svg](keila.svg) | [source](https://github.com/pentacent/keila/blob/main/.github/assets/logo.svg) |  |
+| listmonk | [listmonk.png](listmonk.png) | [source](https://github.com/knadh/listmonk/blob/master/static/admin/assets/static/favicon.png) |  |
 | NocoDB | [nocodb.svg](nocodb.svg) | [source](https://nocodb.com/brand/favicon.svg) |  |
 | Obsidian | [obsidian.svg](obsidian.svg) | [source](https://obsidian.md/favicon.svg) |  |
 | OpenBot | [openbot.png](openbot.png) | [source](https://openbot.run/apple-touch-icon.png) |  |
