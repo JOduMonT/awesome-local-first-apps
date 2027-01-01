@@ -71,8 +71,8 @@ function line(app) {
 const used = data.categories.filter((c) => data.listed.some((a) => a.category === c.id));
 const out = [];
 out.push('# Awesome Local-First Apps [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)', '');
-out.push('> Apps that let you leave with your content and your people, that you can drive from code, and that are still maintained.', '');
-out.push('Every entry passes three MUST gates, each with a dated proof link: **G1 Portability** (full export in open formats), **G4 Programmable** (API, CLI or MCP with create, read, update and delete) and **G5 Alive** (a release or commit in the last 12 months). The full method is in [CRITERIA.md](CRITERIA.md). Curated by [JOduMonT](https://jodumont.com/en/local-first/).', '');
+out.push('> **Do I own my data?** Apps that let you leave with your content and your people, that your other tools can use, and that are still maintained.', '');
+out.push('Every entry passes three MUST gates, each with a dated proof link: **G1 Portability** (full export in open formats), **G4 Interoperability** (API, CLI or MCP with create, read, update and delete) and **G5 Alive** (a release or commit in the last 12 months). The full method is in [CRITERIA.md](CRITERIA.md). Curated by [JOduMonT](https://jodumont.com/en/local-first/).', '');
 out.push('<!-- Generated from software.yml by scripts/build-readme.mjs. Do not edit by hand. -->', '');
 out.push('## Contents', '');
 for (const c of used) out.push(`- [${c.en}](#${anchor(c.en)})`);

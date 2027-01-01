@@ -12,7 +12,7 @@ MUST = required to be listed. SHOULD = expected. COULD = a plus. SHOULD and COUL
 | G2 | **Sovereignty** | SHOULD | Self-hosting is at least supported, even if there is also a cloud version. Best: works offline and syncs with no server; a self-hosted server doesn't need to face the internet (LAN, VPN). |
 | G3a | **Can build on it** | SHOULD | Open source, or a licence or plugin system that lets you build on top. |
 | G3b | **Can earn on it** | COULD | The licence allows commercial use (MIT, Apache, GPL…). |
-| G4 | **Programmable** | MUST | At least one of API, CLI or MCP, with create, read, update and delete. Delete-then-recreate fails. |
+| G4 | **Interoperability** | MUST | Your other tools can use your data: at least one of API, CLI or MCP, with create, read, update and delete. Delete-then-recreate fails. |
 | G5 | **Alive** | MUST | A release or commit in the last 12 months. |
 
 Open source is a badge, not a gate, so closed-source apps that keep your data in open formats (like Obsidian) can be listed.
