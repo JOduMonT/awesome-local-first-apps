@@ -90,6 +90,13 @@ Every entry passes three MUST gates, each with a dated proof link: **G1 Portabil
 
 ## AI agents
 
+- [Hermes Agent](https://hermesagent.com) - An AI agent that remembers your work, builds its own skills and runs scheduled tasks on your computer or server.
+  - Replaces Manus
+  - MIT
+  - 🔓 🪟 🍎 🐧 🤖 📱 🌐 🧩 📚 🗣️
+  - 🔌 API · CLI
+  - [AlternativeTo](https://alternativeto.net/software/hermes-agent/about/)
+  - checked 2027-01-01
 - [OpenBot](https://openbot.run) - AI agents that work as a team on your own computer, with the AI plans you already pay for.
   - Replaces Manus, Devin
   - PolyForm Noncommercial 1.0.0 (source available)
@@ -97,6 +104,19 @@ Every entry passes three MUST gates, each with a dated proof link: **G1 Portabil
   - 🔌 MCP
   - ⚠️ G3a partial · ⚠️ G3b no
   - [AlternativeTo](https://alternativeto.net/software/openbot-ai/about/)
+  - checked 2027-01-01
+- [OpenClaw](https://openclaw.ai) - A personal AI assistant on your own computer that you talk to from WhatsApp, Telegram, Slack and other chat apps.
+  - Replaces Manus
+  - MIT
+  - 🔓 🪟 🍎 🐧 🤖 📱 🌐 🧩 📚 🗣️
+  - 🔌 API · CLI
+  - [AlternativeTo](https://alternativeto.net/software/clawdbot/about/)
+  - checked 2027-01-01
+- [Paperclip](https://paperclip.ing) - Runs a team of AI agents like a company, with an org chart, goals, budgets and your approval on key steps.
+  - MIT
+  - 🔓 🍎 🐧 🌐 🧩 📚 👥 🗣️
+  - 🔌 API · CLI · MCP
+  - [AlternativeTo](https://alternativeto.net/software/paperclip-ai/about/)
   - checked 2027-01-01
 
 ## Publishing and comments

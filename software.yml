@@ -218,6 +218,74 @@ listed:
       g5_alive: { pass: true, last_release: 2026-12-31, proof: https://github.com/openbot-hub/openbot/releases }
     checked: 2027-01-01
 
+  - name: OpenClaw
+    url: https://openclaw.ai
+    category: agents
+    description:
+      en: A personal AI assistant on your own computer that you talk to from WhatsApp, Telegram, Slack and other chat apps.
+      fr: Un assistant IA personnel sur votre propre ordinateur, à qui vous parlez depuis WhatsApp, Telegram, Slack et d'autres messageries.
+    licence: MIT
+    open_source: true
+    repo: openclaw/openclaw
+    replaces: [Manus]
+    alternativeto: https://alternativeto.net/software/clawdbot/about/
+    icon: { file: icons/openclaw.svg, source: "https://openclaw.ai/favicon.svg" }
+    platforms: [windows, macos, linux, android, ios, web]
+    badges: [ecosystem, ai-docs, multilingual]
+    gates:
+      g1_portability: { pass: true, proof: https://github.com/openclaw/openclaw/blob/main/docs/cli/backup.md, note: "One command saves settings, sessions, workspaces and SQLite databases in a .tar.gz; memory is plain Markdown files." }
+      g2_sovereignty: { pass: true, proof: "https://github.com/openclaw/openclaw#readme", note: "Runs on your own computer or server; state, memory and credentials stay there. Update check and install count are on by default and can be turned off." }
+      g3a_build: { pass: true, proof: https://github.com/openclaw/openclaw/blob/main/LICENSE }
+      g3b_earn: { pass: true, proof: https://github.com/openclaw/openclaw/blob/main/LICENSE, note: MIT allows commercial use. }
+      g4_programmable: { pass: true, via: [cli, api], proof: https://github.com/openclaw/openclaw/blob/main/docs/gateway/protocol/rpc-talk-config-and-agents.md, note: "Gateway API agents.list, agents.create, agents.update and agents.delete; the CLI also creates, lists, edits and removes automations." }
+      g5_alive: { pass: true, last_release: 2027-01-01, proof: https://github.com/openclaw/openclaw/releases }
+    checked: 2027-01-01
+
+  - name: Paperclip
+    url: https://paperclip.ing
+    category: agents
+    description:
+      en: Runs a team of AI agents like a company, with an org chart, goals, budgets and your approval on key steps.
+      fr: Fait travailler une équipe d'agents IA comme une entreprise, avec un organigramme, des objectifs, des budgets et votre accord aux étapes clés.
+    licence: MIT
+    open_source: true
+    repo: paperclipai/paperclip
+    alternativeto: https://alternativeto.net/software/paperclip-ai/about/
+    icon: { file: icons/paperclip.svg, source: "https://paperclip.ing/favicon.svg" }
+    platforms: [macos, linux, web]
+    badges: [ecosystem, ai-docs, teams, multilingual]
+    gates:
+      g1_portability: { pass: true, proof: https://github.com/paperclipai/paperclip/blob/master/doc/database-backups.md, note: "The whole database saves as an SQL file, every hour by default; agents, projects, tasks and skills also export as Markdown." }
+      g2_sovereignty: { pass: true, proof: "https://github.com/paperclipai/paperclip#readme", note: "Self-hosted with Node.js or Docker and its own PostgreSQL database. Telemetry is on by default and can be turned off." }
+      g3a_build: { pass: true, proof: https://github.com/paperclipai/paperclip/blob/master/LICENSE }
+      g3b_earn: { pass: true, proof: https://github.com/paperclipai/paperclip/blob/master/LICENSE, note: MIT allows commercial use. }
+      g4_programmable: { pass: true, via: [cli, api, mcp], proof: https://github.com/paperclipai/paperclip/blob/master/doc/CLI.md, note: "The CLI creates, reads, updates and deletes agents and issues; a REST API and an MCP server are also available." }
+      g5_alive: { pass: true, last_release: 2026-12-22, proof: https://github.com/paperclipai/paperclip/releases }
+    checked: 2027-01-01
+
+  - name: Hermes Agent
+    url: https://hermesagent.com
+    category: agents
+    description:
+      en: An AI agent that remembers your work, builds its own skills and runs scheduled tasks on your computer or server.
+      fr: Un agent IA qui se souvient de votre travail, crée ses propres compétences et exécute des tâches planifiées sur votre ordinateur ou serveur.
+    licence: MIT
+    open_source: true
+    repo: NousResearch/hermes-agent
+    replaces: [Manus]
+    alternativeto: https://alternativeto.net/software/hermes-agent/about/
+    icon: { file: icons/hermes-agent.png, source: "https://web-assets.nousresearch.com/marketing/99c85f10a0d38f30f695b290ea63f196fc33d6d7/assets/hermes-agent/icon.png" }
+    platforms: [windows, macos, linux, android, ios, web]
+    badges: [ecosystem, ai-docs, multilingual]
+    gates:
+      g1_portability: { pass: true, proof: https://github.com/NousResearch/hermes-agent/blob/main/apps/docs/content/en/user-guide/backup-and-transfer.md, note: "One .zip holds every agent, with its memory, skills, conversations, scheduled jobs and settings." }
+      g2_sovereignty: { pass: true, proof: "https://github.com/NousResearch/hermes-agent#readme", note: "Runs on your own computer or server, with any model you choose." }
+      g3a_build: { pass: true, proof: https://github.com/NousResearch/hermes-agent/blob/main/LICENSE }
+      g3b_earn: { pass: true, proof: https://github.com/NousResearch/hermes-agent/blob/main/LICENSE, note: MIT allows commercial use. }
+      g4_programmable: { pass: true, via: [api, cli], proof: https://github.com/NousResearch/hermes-agent/blob/main/apps/docs/content/en/user-guide/features/api-server.md, note: "REST API to create, read, update and delete scheduled jobs; the CLI manages agent profiles." }
+      g5_alive: { pass: true, last_release: 2026-12-28, proof: https://github.com/NousResearch/hermes-agent/releases }
+    checked: 2027-01-01
+
   - name: pendpost
     url: https://pendpost.com
     category: publishing
