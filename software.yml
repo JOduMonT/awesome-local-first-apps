@@ -5,6 +5,7 @@
 # Gate results: true = passes, false = fails, partial = passes with a limit (say which in `note`).
 # Every gate needs a `proof` link to the project's own page (repo, docs, releases, licence).
 # `replaces` (optional): well-known products people leave for this app; it powers the "alternative to" search on the site.
+# `icon` (optional): the app's official icon in icons/ (SVG or PNG, square), its `source` page, and a `credit` when the licence asks for one. Used only to identify the app.
 
 categories:
   - id: notes
@@ -38,6 +39,7 @@ listed:
     repo: obsidianmd/obsidian-releases
     alternativeto: https://alternativeto.net/software/obsidian/about/
     replaces: [Notion, Evernote, OneNote]
+    icon: { file: icons/obsidian.svg, source: "https://obsidian.md/favicon.svg" }
     platforms: [windows, macos, linux, android, ios]
     badges: [ecosystem, ai-docs, french]
     gates:
@@ -59,6 +61,7 @@ listed:
     open_source: true
     repo: git/git
     alternativeto: https://alternativeto.net/software/git/about/
+    icon: { file: icons/git.svg, source: "https://git-scm.com/downloads/logos", credit: "Git Logo by Jason Long, CC BY 3.0" }
     platforms: [windows, macos, linux]
     badges: [ecosystem, light]
     gates:
@@ -81,6 +84,7 @@ listed:
     repo: kovidgoyal/calibre
     alternativeto: https://alternativeto.net/software/calibre/about/
     replaces: [Kindle library, Apple Books, Adobe Digital Editions]
+    icon: { file: icons/calibre.svg, source: "https://github.com/kovidgoyal/calibre/blob/master/imgsrc/calibre.svg" }
     platforms: [windows, macos, linux]
     badges: [ecosystem, french]
     gates:
@@ -103,6 +107,7 @@ listed:
     repo: nocodb/nocodb
     alternativeto: https://alternativeto.net/software/nocodb/about/
     replaces: [Airtable, Smartsheet]
+    icon: { file: icons/nocodb.svg, source: "https://nocodb.com/brand/favicon.svg" }
     platforms: [web]
     badges: [mcp, ai-docs, teams]
     gates:
@@ -125,6 +130,7 @@ listed:
     repo: bitwarden/clients
     alternativeto: https://alternativeto.net/software/bitwarden--free-password-manager/about/
     replaces: [LastPass, 1Password, Dashlane]
+    icon: { file: icons/bitwarden.svg, source: "https://github.com/bitwarden/brand/blob/main/icons/icon.svg" }
     platforms: [windows, macos, linux, android, ios]
     badges: [mcp, ai-docs, 2fa, teams, french]
     gates:
@@ -147,6 +153,7 @@ listed:
     repo: syncthing/syncthing
     alternativeto: https://alternativeto.net/software/syncthing/about/
     replaces: [Dropbox, Google Drive, OneDrive]
+    icon: { file: icons/syncthing.svg, source: "https://github.com/syncthing/syncthing/blob/main/assets/logo-only.svg" }
     platforms: [windows, macos, linux]
     badges: [light, french]
     gates:
@@ -169,6 +176,7 @@ listed:
     repo: tailscale/tailscale
     alternativeto: https://alternativeto.net/software/tailscale/about/
     replaces: [OpenVPN Access Server, Cisco AnyConnect]
+    icon: { file: icons/tailscale.svg, source: "https://tailscale.com/favicon.svg" }
     platforms: [windows, macos, linux, android, ios]
     badges: [ai-docs, teams]
     gates:

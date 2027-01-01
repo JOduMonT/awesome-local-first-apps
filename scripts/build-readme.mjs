@@ -1,5 +1,5 @@
-// Builds README.md from software.yml. `node scripts/build-readme.mjs --check` fails if README.md is stale.
-import { readFileSync, writeFileSync } from 'node:fs';
+// Builds README.md and icons/README.md from software.yml. `node scripts/build-readme.mjs --check` fails if either is stale.
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { parse } from 'yaml';
 
 const MUST = ['g1_portability', 'g4_programmable', 'g5_alive'];
@@ -18,6 +18,25 @@ for (const app of data.listed) {
 	for (const p of app.platforms ?? []) if (!PLATFORM[p]) errors.push(`${app.name}: unknown platform ${p}`);
 	for (const b of app.badges ?? []) if (!BADGE[b]) errors.push(`${app.name}: unknown badge ${b}`);
 	if (app.replaces !== undefined && !(Array.isArray(app.replaces) && app.replaces.every((r) => typeof r === 'string' && r.trim()))) errors.push(`${app.name}: replaces must be a list of product names`);
+	if (app.icon !== undefined) errors.push(...checkIcon(app));
+}
+
+// Icons: a square SVG or PNG in icons/, with the page it came from. SVGs must be plain drawings (no scripts,
+// event handlers or outside links), because the site serves them as images from its own domain.
+function checkIcon(app) {
+	const { file, source, credit } = app.icon ?? {};
+	if (typeof file !== 'string' || !/^icons\/[a-z0-9-]+\.(svg|png)$/.test(file)) return [`${app.name}: icon.file must look like icons/<name>.svg or .png`];
+	if (typeof source !== 'string' || !source.startsWith('https://')) return [`${app.name}: icon.source must be the https page the icon came from`];
+	if (credit !== undefined && (typeof credit !== 'string' || !credit.trim())) return [`${app.name}: icon.credit must be text`];
+	const path = new URL(`../${file}`, import.meta.url);
+	if (!existsSync(path)) return [`${app.name}: ${file} is missing`];
+	const bytes = readFileSync(path);
+	if (bytes.length > 64 * 1024) return [`${app.name}: ${file} is over 64 KB`];
+	if (file.endsWith('.svg')) {
+		const svg = bytes.toString('utf8');
+		if (/<script|<foreignObject|@import|\son[a-z]+\s*=|href\s*=\s*["'](?!#)|url\(\s*["']?(?!#)/i.test(svg)) return [`${app.name}: ${file} has a script, an event handler or an outside link`];
+	}
+	return [];
 }
 if (errors.length) {
 	console.error(errors.join('\n'));
@@ -73,17 +92,33 @@ out.push('- 🧩 Plugins or themes and an active community · 🔌 Official MCP 
 out.push('- ⚠️ A SHOULD or COULD gate that is only partly met or not met: G2 Sovereignty (self-hosting), G3a Can build on it, G3b Can earn on it.', '');
 out.push('## Contributing', '', 'Edit `software.yml` with a proof link for each gate, run `npm run build`, and open a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md).', '');
 
-const readme = out.join('\n');
-const path = new URL('../README.md', import.meta.url);
-if (process.argv.includes('--check')) {
-	let current = '';
-	try { current = readFileSync(path, 'utf8'); } catch {}
-	if (current !== readme) {
-		console.error('README.md is out of date: run `npm run build` and commit the result.');
-		process.exit(1);
-	}
-	console.log(`README.md is up to date (${data.listed.length} apps).`);
-} else {
-	writeFileSync(path, readme);
-	console.log(`README.md written (${data.listed.length} apps).`);
+// icons/README.md: where each icon came from, and the credit its licence asks for.
+const withIcon = data.listed.filter((a) => a.icon).sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }));
+const credits = [
+	'# Icons',
+	'',
+	'Each app\'s official icon, used only to identify the app on [jodumont.com/en/local-first](https://jodumont.com/en/local-first/). The icons and names belong to their owners; listing one implies no endorsement.',
+	'',
+	'<!-- Generated from software.yml by scripts/build-readme.mjs. Do not edit by hand. -->',
+	'',
+	'| App | File | Source | Credit |',
+	'|---|---|---|---|',
+	...withIcon.map((a) => `| ${a.name} | [${a.icon.file.slice(6)}](${a.icon.file.slice(6)}) | [source](${a.icon.source}) | ${a.icon.credit ?? ''} |`),
+	'',
+].join('\n');
+
+const files = [
+	['README.md', out.join('\n')],
+	['icons/README.md', credits],
+];
+let stale = false;
+for (const [name, text] of files) {
+	const path = new URL(`../${name}`, import.meta.url);
+	if (process.argv.includes('--check')) {
+		let current = '';
+		try { current = readFileSync(path, 'utf8'); } catch {}
+		if (current !== text) { console.error(`${name} is out of date: run \`npm run build\` and commit the result.`); stale = true; }
+	} else writeFileSync(path, text);
 }
+if (stale) process.exit(1);
+console.log(`README.md and icons/README.md ${process.argv.includes('--check') ? 'are up to date' : 'written'} (${data.listed.length} apps, ${withIcon.length} icons).`);
