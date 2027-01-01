@@ -4,6 +4,7 @@
 #
 # Gate results: true = passes, false = fails, partial = passes with a limit (say which in `note`).
 # Every gate needs a `proof` link to the project's own page (repo, docs, releases, licence).
+# `replaces` (optional): well-known products people leave for this app; it powers the "alternative to" search on the site.
 
 categories:
   - id: notes
@@ -36,6 +37,7 @@ listed:
     open_source: false
     repo: obsidianmd/obsidian-releases
     alternativeto: https://alternativeto.net/software/obsidian/about/
+    replaces: [Notion, Evernote, OneNote]
     platforms: [windows, macos, linux, android, ios]
     badges: [ecosystem, ai-docs, french]
     gates:
@@ -78,6 +80,7 @@ listed:
     open_source: true
     repo: kovidgoyal/calibre
     alternativeto: https://alternativeto.net/software/calibre/about/
+    replaces: [Kindle library, Apple Books, Adobe Digital Editions]
     platforms: [windows, macos, linux]
     badges: [ecosystem, french]
     gates:
@@ -99,6 +102,7 @@ listed:
     open_source: false
     repo: nocodb/nocodb
     alternativeto: https://alternativeto.net/software/nocodb/about/
+    replaces: [Airtable, Smartsheet]
     platforms: [web]
     badges: [mcp, ai-docs, teams]
     gates:
@@ -120,6 +124,7 @@ listed:
     open_source: true
     repo: bitwarden/clients
     alternativeto: https://alternativeto.net/software/bitwarden--free-password-manager/about/
+    replaces: [LastPass, 1Password, Dashlane]
     platforms: [windows, macos, linux, android, ios]
     badges: [mcp, ai-docs, 2fa, teams, french]
     gates:
@@ -141,6 +146,7 @@ listed:
     open_source: true
     repo: syncthing/syncthing
     alternativeto: https://alternativeto.net/software/syncthing/about/
+    replaces: [Dropbox, Google Drive, OneDrive]
     platforms: [windows, macos, linux]
     badges: [light, french]
     gates:
@@ -162,6 +168,7 @@ listed:
     open_source: true
     repo: tailscale/tailscale
     alternativeto: https://alternativeto.net/software/tailscale/about/
+    replaces: [OpenVPN Access Server, Cisco AnyConnect]
     platforms: [windows, macos, linux, android, ios]
     badges: [ai-docs, teams]
     gates:

@@ -5,7 +5,7 @@ Thanks for helping. Suggestions and corrections are welcome.
 ## Suggest an app
 
 1. Check it against the gates in [CRITERIA.md](CRITERIA.md). It must pass the three MUST gates: G1 Portability, G4 Programmable and G5 Alive.
-2. Add it to `software.yml` under `listed`, with a proof link for every gate, the date you checked it, and its [AlternativeTo](https://alternativeto.net) page.
+2. Add it to `software.yml` under `listed`, with a proof link for every gate, the date you checked it, and its [AlternativeTo](https://alternativeto.net) page. Optional: `replaces`, the well-known products people leave for it (for example `[Notion, Evernote]`).
 3. Run `npm install` once, then `npm run build` to regenerate `README.md`.
 4. Open a pull request with both files.
 

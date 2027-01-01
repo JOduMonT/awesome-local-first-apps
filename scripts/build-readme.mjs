@@ -17,6 +17,7 @@ for (const app of data.listed) {
 	if (!data.categories.some((c) => c.id === app.category)) errors.push(`${app.name}: unknown category ${app.category}`);
 	for (const p of app.platforms ?? []) if (!PLATFORM[p]) errors.push(`${app.name}: unknown platform ${p}`);
 	for (const b of app.badges ?? []) if (!BADGE[b]) errors.push(`${app.name}: unknown badge ${b}`);
+	if (app.replaces !== undefined && !(Array.isArray(app.replaces) && app.replaces.every((r) => typeof r === 'string' && r.trim()))) errors.push(`${app.name}: replaces must be a list of product names`);
 }
 if (errors.length) {
 	console.error(errors.join('\n'));
@@ -37,7 +38,8 @@ function line(app) {
 		.filter(([g, r]) => !MUST.includes(g) && r.pass !== true)
 		.map(([g, r]) => `⚠️ ${SHORT[g]} ${r.pass === false ? 'no' : 'partial'}`);
 	// One app per block: the name and description, then one fact per sub-line so it scans top to bottom.
-	const details = [app.licence, marks, limits.join(' · '), `[AlternativeTo](${app.alternativeto})`, `checked ${app.checked}${isStale(app.checked) ? ' (stale)' : ''}`];
+	const replaces = app.replaces?.length ? `Replaces ${app.replaces.join(', ')}` : '';
+	const details = [replaces, app.licence, marks, limits.join(' · '), `[AlternativeTo](${app.alternativeto})`, `checked ${app.checked}${isStale(app.checked) ? ' (stale)' : ''}`];
 	return [`- [${app.name}](${app.url}) - ${app.description.en}`, ...details.filter(Boolean).map((d) => `  - ${d}`)].join('\n');
 }
 
