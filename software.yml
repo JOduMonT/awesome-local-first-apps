@@ -29,6 +29,9 @@ categories:
   - id: agents
     en: AI agents
     fr: Agents IA
+  - id: publishing
+    en: Publishing and comments
+    fr: Publication et commentaires
 
 listed:
   - name: Obsidian
@@ -211,6 +214,50 @@ listed:
       g3b_earn: { pass: false, proof: https://github.com/openbot-hub/openbot/blob/main/LICENSE, note: PolyForm Noncommercial; commercial use needs a paid licence. }
       g4_programmable: { pass: true, via: [mcp], proof: https://github.com/openbot-hub/openbot/blob/main/docs/openbot-mcp.md, note: "MCP server with scoped API keys: read, add, change and remove memories; create and edit agents and routines." }
       g5_alive: { pass: true, last_release: 2026-12-31, proof: https://github.com/openbot-hub/openbot/releases }
+    checked: 2027-01-01
+
+  - name: pendpost
+    url: https://pendpost.com
+    category: publishing
+    description:
+      en: Social media planner where your AI agent drafts and schedules posts, and nothing publishes until you approve it.
+      fr: Un planificateur de réseaux sociaux où votre agent IA rédige et planifie les publications, et rien ne part sans votre accord.
+    licence: MIT
+    open_source: true
+    repo: pendpost/pendpost
+    replaces: [Buffer, Hootsuite, Later]
+    icon: { file: icons/pendpost.svg, source: "https://pendpost.com/favicon.svg" }
+    platforms: [windows, macos, linux, web]
+    badges: [ai-docs, multilingual]
+    gates:
+      g1_portability: { pass: true, proof: "https://github.com/pendpost/pendpost#architecture", note: "Plans, drafts, media and history are local JSON and files in your own data folder; credentials stay in your own .env." }
+      g2_sovereignty: { pass: true, proof: "https://github.com/pendpost/pendpost#quickstart", note: "Runs on your own computer (Node.js, Docker or the Mac app) with no account; the 24/7 cloud is optional." }
+      g3a_build: { pass: true, proof: https://github.com/pendpost/pendpost/blob/develop/LICENSE }
+      g3b_earn: { pass: true, proof: https://github.com/pendpost/pendpost/blob/develop/LICENSE, note: MIT allows commercial use. }
+      g4_programmable: { pass: true, via: [mcp, api, cli], proof: "https://github.com/pendpost/pendpost#what-the-mcp-tools-do", note: "MCP tools plan_create_post, plan_get, plan_update_post and plan_delete_post, mirrored by a REST API; publishing waits for approve_post." }
+      g5_alive: { pass: true, last_release: 2026-12-30, proof: https://github.com/pendpost/pendpost/releases }
+    checked: 2027-01-01
+
+  - name: Garrul
+    url: https://garrul.com
+    category: publishing
+    description:
+      en: Comments for static sites and blogs, running as one Worker in your own Cloudflare account.
+      fr: Des commentaires pour sites statiques et blogues, dans un seul Worker de votre propre compte Cloudflare.
+    licence: Apache-2.0
+    open_source: true
+    repo: KingPin/Garrul
+    replaces: [Disqus]
+    icon: { file: icons/garrul.png, source: "https://garrul.com/assets/favicon-192x192.png" }
+    platforms: [web]
+    badges: [ai-docs, teams, multilingual]
+    gates:
+      g1_portability: { pass: true, proof: "https://github.com/KingPin/Garrul/blob/main/AGENTS-OPERATE.md#site-wide-export-json--csv", note: "Full JSON export of posts, comments, users (with emails) and subscriptions, a comments CSV, and a .sql dump of the database." }
+      g2_sovereignty: { pass: partial, proof: https://github.com/KingPin/Garrul/blob/main/INSTALL.md, note: "Self-hosted in your own Cloudflare account, with no server to run; it needs Cloudflare (D1, KV, Turnstile)." }
+      g3a_build: { pass: true, proof: https://github.com/KingPin/Garrul/blob/main/LICENSE }
+      g3b_earn: { pass: true, proof: https://github.com/KingPin/Garrul/blob/main/LICENSE, note: Apache-2.0 allows commercial use. }
+      g4_programmable: { pass: true, via: [api], proof: https://github.com/KingPin/Garrul/blob/main/src/routes/api.comments.ts, note: "REST API /api/v1/comments: POST, GET, PATCH and DELETE, behind a session; API keys for scripts are designed, not built yet." }
+      g5_alive: { pass: true, last_release: 2026-12-28, proof: https://github.com/KingPin/Garrul/releases }
     checked: 2027-01-01
 
 # Tools that fail a MUST gate (G1, G4 or G5). One line and a proof link each.

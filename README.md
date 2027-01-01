@@ -15,6 +15,7 @@ Every entry passes three MUST gates, each with a dated proof link: **G1 Portabil
 - [Passwords](#passwords)
 - [Sync and network](#sync-and-network)
 - [AI agents](#ai-agents)
+- [Publishing and comments](#publishing-and-comments)
 - [Legend](#legend)
 
 ## Notes and knowledge
@@ -94,6 +95,22 @@ Every entry passes three MUST gates, each with a dated proof link: **G1 Portabil
   - 🪟 🍎 🐧 🤖 📱 🌐 🧩 📚 👥 🗣️
   - 🔌 MCP
   - ⚠️ G3a partial · ⚠️ G3b no
+  - checked 2027-01-01
+
+## Publishing and comments
+
+- [Garrul](https://garrul.com) - Comments for static sites and blogs, running as one Worker in your own Cloudflare account.
+  - Replaces Disqus
+  - Apache-2.0
+  - 🔓 🌐 📚 👥 🗣️
+  - 🔌 API
+  - ⚠️ G2 partial
+  - checked 2027-01-01
+- [pendpost](https://pendpost.com) - Social media planner where your AI agent drafts and schedules posts, and nothing publishes until you approve it.
+  - Replaces Buffer, Hootsuite, Later
+  - MIT
+  - 🔓 🪟 🍎 🐧 🌐 📚 🗣️
+  - 🔌 API · CLI · MCP
   - checked 2027-01-01
 
 ## Legend
