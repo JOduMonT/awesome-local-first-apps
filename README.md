@@ -22,6 +22,7 @@ Every entry passes three MUST gates, each with a dated proof link: **G1 Portabil
   - Replaces Notion, Evernote, OneNote
   - Proprietary, free for all uses
   - 🪟 🍎 🐧 🤖 📱 🧩 📚 🗣️
+  - 🔌 API · CLI
   - [AlternativeTo](https://alternativeto.net/software/obsidian/about/)
   - checked 2026-12-31
 
@@ -29,7 +30,8 @@ Every entry passes three MUST gates, each with a dated proof link: **G1 Portabil
 
 - [Git](https://git-scm.com) - Version control for any folder of files; every copy holds the full history.
   - GPL-2.0
-  - 🔓 🪟 🍎 🐧 🧩 🪶
+  - 🔓 🪟 🍎 🐧 🧩 🪶 🗣️
+  - 🔌 CLI
   - [AlternativeTo](https://alternativeto.net/software/git/about/)
   - checked 2026-12-31
 
@@ -39,6 +41,7 @@ Every entry passes three MUST gates, each with a dated proof link: **G1 Portabil
   - Replaces Kindle library, Apple Books, Adobe Digital Editions
   - GPL-3.0
   - 🔓 🪟 🍎 🐧 🧩 🗣️
+  - 🔌 CLI
   - [AlternativeTo](https://alternativeto.net/software/calibre/about/)
   - checked 2026-12-31
 
@@ -47,7 +50,8 @@ Every entry passes three MUST gates, each with a dated proof link: **G1 Portabil
 - [NocoDB](https://nocodb.com) - Spreadsheet-style interface and REST API on top of your own SQL database.
   - Replaces Airtable, Smartsheet
   - Sustainable Use License (source available)
-  - 🌐 🔌 📚 👥
+  - 🌐 📚 👥 🗣️
+  - 🔌 API · MCP
   - ⚠️ G3a partial · ⚠️ G3b no
   - [AlternativeTo](https://alternativeto.net/software/nocodb/about/)
   - checked 2026-12-31
@@ -57,7 +61,8 @@ Every entry passes three MUST gates, each with a dated proof link: **G1 Portabil
 - [Bitwarden](https://bitwarden.com) - Password manager with a full export, a CLI and an official self-hosted server.
   - Replaces LastPass, 1Password, Dashlane
   - GPL-3.0 / AGPL-3.0 (some parts under the Bitwarden License)
-  - 🔓 🪟 🍎 🐧 🤖 📱 🔌 📚 🔐 👥 🗣️
+  - 🔓 🪟 🍎 🐧 🤖 📱 📚 🔐 👥 🗣️
+  - 🔌 API · CLI · MCP
   - ⚠️ G3b partial
   - [AlternativeTo](https://alternativeto.net/software/bitwarden--free-password-manager/about/)
   - checked 2026-12-31
@@ -68,12 +73,14 @@ Every entry passes three MUST gates, each with a dated proof link: **G1 Portabil
   - Replaces Dropbox, Google Drive, OneDrive
   - MPL-2.0
   - 🔓 🪟 🍎 🐧 🪶 🗣️
+  - 🔌 API · CLI
   - [AlternativeTo](https://alternativeto.net/software/syncthing/about/)
   - checked 2026-12-31
 - [Tailscale](https://tailscale.com) - Private network between your devices, so a self-hosted server never faces the internet.
   - Replaces OpenVPN Access Server, Cisco AnyConnect
   - BSD-3-Clause (clients); the coordination server is a paid service
   - 🔓 🪟 🍎 🐧 🤖 📱 📚 👥
+  - 🔌 API · CLI
   - ⚠️ G2 partial
   - [AlternativeTo](https://alternativeto.net/software/tailscale/about/)
   - checked 2026-12-31
@@ -82,7 +89,8 @@ Every entry passes three MUST gates, each with a dated proof link: **G1 Portabil
 
 - 🔓 Open source licence.
 - 🪟 Windows · 🍎 macOS · 🐧 Linux · 🤖 Android · 📱 iOS · 🌐 Web or self-hosted server.
-- 🧩 Plugins or themes and an active community · 🔌 Official MCP server · 📚 Docs ready for AI (llms.txt or Markdown) · 🪶 Light to self-host · 🔐 Two-step sign-in or passkeys · 🗣️ French interface · 👥 Built for a small team.
+- 🧩 Plugins or themes and an active community · 📚 Docs ready for AI (llms.txt or Markdown) · 🪶 Light to self-host · 🔐 Two-step sign-in or passkeys · 🗣️ Multilingual interface · 👥 Built for a small team.
+- 🔌 How you drive it from code, in the background: API, CLI or MCP (from the G4 proof).
 - ⚠️ A SHOULD or COULD gate that is only partly met or not met: G2 Sovereignty (self-hosting), G3a Can build on it, G3b Can earn on it.
 
 ## Contributing

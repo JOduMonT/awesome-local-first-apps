@@ -5,7 +5,8 @@ import { parse } from 'yaml';
 const MUST = ['g1_portability', 'g4_programmable', 'g5_alive'];
 const SHORT = { g1_portability: 'G1', g2_sovereignty: 'G2', g3a_build: 'G3a', g3b_earn: 'G3b', g4_programmable: 'G4', g5_alive: 'G5' };
 const PLATFORM = { windows: '🪟', macos: '🍎', linux: '🐧', android: '🤖', ios: '📱', web: '🌐' };
-const BADGE = { ecosystem: '🧩', mcp: '🔌', 'ai-docs': '📚', light: '🪶', '2fa': '🔐', french: '🗣️', teams: '👥' };
+const BADGE = { ecosystem: '🧩', 'ai-docs': '📚', light: '🪶', '2fa': '🔐', multilingual: '🗣️', teams: '👥' };
+const VIA = { api: 'API', cli: 'CLI', mcp: 'MCP' };
 const STALE_DAYS = 365;
 
 const data = parse(readFileSync(new URL('../software.yml', import.meta.url), 'utf8'));
@@ -19,6 +20,7 @@ for (const app of data.listed) {
 	for (const b of app.badges ?? []) if (!BADGE[b]) errors.push(`${app.name}: unknown badge ${b}`);
 	if (app.replaces !== undefined && !(Array.isArray(app.replaces) && app.replaces.every((r) => typeof r === 'string' && r.trim()))) errors.push(`${app.name}: replaces must be a list of product names`);
 	if (app.icon !== undefined) errors.push(...checkIcon(app));
+	for (const v of app.gates?.g4_programmable?.via ?? []) if (!VIA[v]) errors.push(`${app.name}: unknown G4 via ${v} (use api, cli or mcp)`);
 }
 
 // Icons: a square SVG or PNG in icons/, with the page it came from. SVGs must be plain drawings (no scripts,
@@ -58,7 +60,9 @@ function line(app) {
 		.map(([g, r]) => `⚠️ ${SHORT[g]} ${r.pass === false ? 'no' : 'partial'}`);
 	// One app per block: the name and description, then one fact per sub-line so it scans top to bottom.
 	const replaces = app.replaces?.length ? `Replaces ${app.replaces.join(', ')}` : '';
-	const details = [replaces, app.licence, marks, limits.join(' · '), `[AlternativeTo](${app.alternativeto})`, `checked ${app.checked}${isStale(app.checked) ? ' (stale)' : ''}`];
+	const via = Object.keys(VIA).filter((v) => app.gates.g4_programmable.via?.includes(v));
+	const code = via.length ? `🔌 ${via.map((v) => VIA[v]).join(' · ')}` : '';
+	const details = [replaces, app.licence, marks, code, limits.join(' · '), `[AlternativeTo](${app.alternativeto})`, `checked ${app.checked}${isStale(app.checked) ? ' (stale)' : ''}`];
 	return [`- [${app.name}](${app.url}) - ${app.description.en}`, ...details.filter(Boolean).map((d) => `  - ${d}`)].join('\n');
 }
 
@@ -88,7 +92,8 @@ if (data.not_listed?.length) {
 out.push('## Legend', '');
 out.push('- 🔓 Open source licence.');
 out.push('- 🪟 Windows · 🍎 macOS · 🐧 Linux · 🤖 Android · 📱 iOS · 🌐 Web or self-hosted server.');
-out.push('- 🧩 Plugins or themes and an active community · 🔌 Official MCP server · 📚 Docs ready for AI (llms.txt or Markdown) · 🪶 Light to self-host · 🔐 Two-step sign-in or passkeys · 🗣️ French interface · 👥 Built for a small team.');
+out.push('- 🧩 Plugins or themes and an active community · 📚 Docs ready for AI (llms.txt or Markdown) · 🪶 Light to self-host · 🔐 Two-step sign-in or passkeys · 🗣️ Multilingual interface · 👥 Built for a small team.');
+out.push('- 🔌 How you drive it from code, in the background: API, CLI or MCP (from the G4 proof).');
 out.push('- ⚠️ A SHOULD or COULD gate that is only partly met or not met: G2 Sovereignty (self-hosting), G3a Can build on it, G3b Can earn on it.', '');
 out.push('## Contributing', '', 'Edit `software.yml` with a proof link for each gate, run `npm run build`, and open a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md).', '');
 

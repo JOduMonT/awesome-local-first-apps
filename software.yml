@@ -41,7 +41,7 @@ listed:
     replaces: [Notion, Evernote, OneNote]
     icon: { file: icons/obsidian.svg, source: "https://obsidian.md/favicon.svg" }
     platforms: [windows, macos, linux, android, ios]
-    badges: [ecosystem, ai-docs, french]
+    badges: [ecosystem, ai-docs, multilingual]
     gates:
       g1_portability: { pass: true, proof: https://obsidian.md/help/data-storage, note: Plain Markdown files in a folder you choose. }
       g2_sovereignty: { pass: true, proof: https://obsidian.md/help/data-storage, note: No server needed; sync with any tool (Git, Syncthing) or the paid Obsidian Sync. }
@@ -63,7 +63,7 @@ listed:
     alternativeto: https://alternativeto.net/software/git/about/
     icon: { file: icons/git.svg, source: "https://git-scm.com/downloads/logos", credit: "Git Logo by Jason Long, CC BY 3.0" }
     platforms: [windows, macos, linux]
-    badges: [ecosystem, light]
+    badges: [ecosystem, light, multilingual]
     gates:
       g1_portability: { pass: true, proof: https://git-scm.com/book/en/v2/Git-Internals-Plumbing-and-Porcelain, note: Your files stay plain files; the history is an open, documented format. }
       g2_sovereignty: { pass: true, proof: https://git-scm.com/book/en/v2/Git-on-the-Server-The-Protocols, note: No server needed; any machine over SSH can host a shared copy. }
@@ -86,7 +86,7 @@ listed:
     replaces: [Kindle library, Apple Books, Adobe Digital Editions]
     icon: { file: icons/calibre.svg, source: "https://github.com/kovidgoyal/calibre/blob/master/imgsrc/calibre.svg" }
     platforms: [windows, macos, linux]
-    badges: [ecosystem, french]
+    badges: [ecosystem, multilingual]
     gates:
       g1_portability: { pass: true, proof: https://manual.calibre-ebook.com/faq.html, note: Books stay as files in folders; the catalogue is a SQLite file. }
       g2_sovereignty: { pass: true, proof: https://manual.calibre-ebook.com/server.html, note: Desktop app, plus a content server you host yourself. }
@@ -109,7 +109,7 @@ listed:
     replaces: [Airtable, Smartsheet]
     icon: { file: icons/nocodb.svg, source: "https://nocodb.com/brand/favicon.svg" }
     platforms: [web]
-    badges: [mcp, ai-docs, teams]
+    badges: [ai-docs, teams, multilingual]
     gates:
       g1_portability: { pass: true, proof: https://github.com/nocodb/nocodb, note: Your rows live in your own PostgreSQL, MySQL or SQLite database. }
       g2_sovereignty: { pass: true, proof: https://github.com/nocodb/nocodb, note: Use the cloud or self-host it with Docker. }
@@ -132,7 +132,7 @@ listed:
     replaces: [LastPass, 1Password, Dashlane]
     icon: { file: icons/bitwarden.svg, source: "https://github.com/bitwarden/brand/blob/main/icons/icon.svg" }
     platforms: [windows, macos, linux, android, ios]
-    badges: [mcp, ai-docs, 2fa, teams, french]
+    badges: [ai-docs, 2fa, teams, multilingual]
     gates:
       g1_portability: { pass: true, proof: https://bitwarden.com/help/export-your-data/, note: Export the full vault to .json or .csv. }
       g2_sovereignty: { pass: true, proof: https://bitwarden.com/help/install-on-premise-linux/, note: Use the cloud or the official self-hosted server. }
@@ -155,7 +155,7 @@ listed:
     replaces: [Dropbox, Google Drive, OneDrive]
     icon: { file: icons/syncthing.svg, source: "https://github.com/syncthing/syncthing/blob/main/assets/logo-only.svg" }
     platforms: [windows, macos, linux]
-    badges: [light, french]
+    badges: [light, multilingual]
     gates:
       g1_portability: { pass: true, proof: https://docs.syncthing.net/intro/getting-started.html, note: It syncs your plain files; it has no format of its own. }
       g2_sovereignty: { pass: true, proof: https://docs.syncthing.net/intro/getting-started.html, note: Device to device; nothing needs to face the internet. }

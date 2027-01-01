@@ -37,11 +37,11 @@ Shown on each entry, never required.
 | 🔓 | Open source licence |
 | 🪟 🍎 🐧 🤖 📱 🌐 | Windows, macOS, Linux, Android, iOS, web or self-hosted server |
 | 🧩 | Plugins or themes, and an active community |
-| 🔌 | Official MCP server |
+| 🔌 | Drive it from code, in the background: which of API, CLI and MCP it offers (from the G4 proof, `via`) |
 | 📚 | Docs ready for AI: llms.txt or Markdown docs |
 | 🪶 | Light: a self-hosted server runs on a small box |
 | 🔐 | Two-step sign-in or passkeys, if it has accounts |
-| 🗣️ | French interface |
+| 🗣️ | Multilingual: the interface ships in more than one language |
 | 👥 | Built for a small team: roles and sharing |
 
 ## Evidence
