@@ -26,6 +26,9 @@ categories:
   - id: network
     en: Sync and network
     fr: Synchronisation et réseau
+  - id: agents
+    en: AI agents
+    fr: Agents IA
 
 listed:
   - name: Obsidian
@@ -187,6 +190,28 @@ listed:
       g4_programmable: { pass: true, via: [api, cli], proof: https://tailscale.com/api, note: API for devices, keys and the policy file; full CLI. }
       g5_alive: { pass: true, last_release: 2026-12-16, proof: https://github.com/tailscale/tailscale/releases }
     checked: 2026-12-31
+
+  - name: OpenBot
+    url: https://openbot.run
+    category: agents
+    description:
+      en: AI agents that work as a team on your own computer, with the AI plans you already pay for.
+      fr: Des agents IA qui travaillent en équipe sur votre propre ordinateur, avec les abonnements IA que vous payez déjà.
+    licence: PolyForm Noncommercial 1.0.0 (source available)
+    open_source: false
+    repo: openbot-hub/openbot
+    replaces: [Manus, Devin]
+    icon: { file: icons/openbot.png, source: "https://openbot.run/apple-touch-icon.png" }
+    platforms: [windows, macos, linux, android, ios, web]
+    badges: [ecosystem, ai-docs, teams, multilingual]
+    gates:
+      g1_portability: { pass: true, proof: "https://github.com/openbot-hub/openbot/blob/main/docs/architecture/agents.md#instance-transfer", note: "Transfer exports one .zip: agents, skills, routines, memories and files, plus chat history if you choose (a JSON manifest and plain folders)." }
+      g2_sovereignty: { pass: true, proof: https://github.com/openbot-hub/openbot/blob/main/docs/self-hosted-server.md, note: Runs on your own computer; a team server can be self-hosted on Linux or Docker. }
+      g3a_build: { pass: partial, proof: https://github.com/openbot-hub/openbot/blob/main/LICENSE, note: "Source available; you can build skills and MCP tools on it, for noncommercial use." }
+      g3b_earn: { pass: false, proof: https://github.com/openbot-hub/openbot/blob/main/LICENSE, note: PolyForm Noncommercial; commercial use needs a paid licence. }
+      g4_programmable: { pass: true, via: [mcp], proof: https://github.com/openbot-hub/openbot/blob/main/docs/openbot-mcp.md, note: "MCP server with scoped API keys: read, add, change and remove memories; create and edit agents and routines." }
+      g5_alive: { pass: true, last_release: 2026-12-31, proof: https://github.com/openbot-hub/openbot/releases }
+    checked: 2027-01-01
 
 # Tools that fail a MUST gate (G1, G4 or G5). One line and a proof link each.
 not_listed: []

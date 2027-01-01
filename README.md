@@ -14,6 +14,7 @@ Every entry passes three MUST gates, each with a dated proof link: **G1 Portabil
 - [Databases and tables](#databases-and-tables)
 - [Passwords](#passwords)
 - [Sync and network](#sync-and-network)
+- [AI agents](#ai-agents)
 - [Legend](#legend)
 
 ## Notes and knowledge
@@ -84,6 +85,16 @@ Every entry passes three MUST gates, each with a dated proof link: **G1 Portabil
   - ⚠️ G2 partial
   - [AlternativeTo](https://alternativeto.net/software/tailscale/about/)
   - checked 2026-12-31
+
+## AI agents
+
+- [OpenBot](https://openbot.run) - AI agents that work as a team on your own computer, with the AI plans you already pay for.
+  - Replaces Manus, Devin
+  - PolyForm Noncommercial 1.0.0 (source available)
+  - 🪟 🍎 🐧 🤖 📱 🌐 🧩 📚 👥 🗣️
+  - 🔌 MCP
+  - ⚠️ G3a partial · ⚠️ G3b no
+  - checked 2027-01-01
 
 ## Legend
 

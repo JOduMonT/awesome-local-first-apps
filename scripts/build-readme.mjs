@@ -62,7 +62,7 @@ function line(app) {
 	const replaces = app.replaces?.length ? `Replaces ${app.replaces.join(', ')}` : '';
 	const via = Object.keys(VIA).filter((v) => app.gates.g4_programmable.via?.includes(v));
 	const code = via.length ? `🔌 ${via.map((v) => VIA[v]).join(' · ')}` : '';
-	const details = [replaces, app.licence, marks, code, limits.join(' · '), `[AlternativeTo](${app.alternativeto})`, `checked ${app.checked}${isStale(app.checked) ? ' (stale)' : ''}`];
+	const details = [replaces, app.licence, marks, code, limits.join(' · '), app.alternativeto ? `[AlternativeTo](${app.alternativeto})` : '', `checked ${app.checked}${isStale(app.checked) ? ' (stale)' : ''}`];
 	return [`- [${app.name}](${app.url}) - ${app.description.en}`, ...details.filter(Boolean).map((d) => `  - ${d}`)].join('\n');
 }
 
