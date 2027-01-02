@@ -391,6 +391,7 @@ listed:
     open_source: true
     repo: KingPin/Garrul
     replaces: [Disqus]
+    alternativeto: https://alternativeto.net/software/garrul/about/
     icon: { file: icons/garrul.png, source: "https://garrul.com/assets/favicon-192x192.png" }
     platforms: [web]
     badges: [ai-docs, teams, multilingual]

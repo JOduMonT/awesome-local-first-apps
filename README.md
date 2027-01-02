@@ -157,6 +157,7 @@ Every entry passes three MUST gates, each with a dated proof link: **G1 Portabil
   - 🔓 🌐 📚 👥 🗣️
   - 🔌 API
   - ⚠️ G2 partial
+  - [AlternativeTo](https://alternativeto.net/software/garrul/about/)
   - checked 2027-01-01
 - [Ghost](https://ghost.org) - Website, newsletter and paid memberships in one, on your own server or on Ghost's hosting.
   - Replaces Substack, Medium, Patreon
