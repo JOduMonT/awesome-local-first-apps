@@ -15,6 +15,7 @@ Every entry passes three MUST gates, each with a dated proof link: **G1 Portabil
 - [Passwords](#passwords)
 - [Sync and network](#sync-and-network)
 - [AI agents](#ai-agents)
+- [AI gateways](#ai-gateways)
 - [Publishing and comments](#publishing-and-comments)
 - [Not listed](#not-listed)
 - [Legend](#legend)
@@ -118,6 +119,27 @@ Every entry passes three MUST gates, each with a dated proof link: **G1 Portabil
   - 🔌 API · CLI · MCP
   - [AlternativeTo](https://alternativeto.net/software/paperclip-ai/about/)
   - checked 2027-01-01
+
+## AI gateways
+
+- [Bifrost](https://www.getmaxim.ai/bifrost) - A fast gateway on your own computer or server that gives your apps and coding agents one address for many AI providers.
+  - Replaces OpenRouter (with your own provider keys)
+  - Apache-2.0
+  - 🔓 🪟 🍎 🐧 🌐 🧩 📚
+  - 🔌 API
+  - checked 2027-01-02
+- [EasyCLIProxyAPI](https://github.com/router-for-me/EasyCLIProxyAPI) - Desktop app that gives your coding agents one local address for all your AI accounts; use an API key for Claude, because Anthropic does not allow Claude plan logins in third-party apps.
+  - MIT
+  - 🔓 🪟 🍎 🐧 🌐 🧩 🗣️
+  - 🔌 API
+  - checked 2027-01-02
+- [LiteLLM](https://www.litellm.ai) - One address on your own server for 100+ AI providers, with a key, a budget and a spending record for each app or person.
+  - Replaces OpenRouter (with your own provider keys)
+  - MIT (the enterprise folder has its own licence)
+  - 🔓 🪟 🍎 🐧 🌐 🧩 📚 👥
+  - 🔌 API · CLI
+  - [AlternativeTo](https://alternativeto.net/software/litellm/about/)
+  - checked 2027-01-02
 
 ## Publishing and comments
 

@@ -30,6 +30,9 @@ categories:
   - id: agents
     en: AI agents
     fr: Agents IA
+  - id: gateways
+    en: AI gateways
+    fr: Passerelles IA
   - id: publishing
     en: Publishing and comments
     fr: Publication et commentaires
@@ -286,6 +289,75 @@ listed:
       g5_alive: { pass: true, last_release: 2026-12-28, proof: https://github.com/NousResearch/hermes-agent/releases }
     checked: 2027-01-01
 
+  - name: LiteLLM
+    url: https://www.litellm.ai
+    category: gateways
+    description:
+      en: One address on your own server for 100+ AI providers, with a key, a budget and a spending record for each app or person.
+      fr: Une seule adresse sur votre propre serveur pour plus de 100 fournisseurs d'IA, avec une clé, un budget et un suivi des dépenses par application ou par personne.
+    licence: MIT (the enterprise folder has its own licence)
+    open_source: true
+    repo: BerriAI/litellm
+    alternativeto: https://alternativeto.net/software/litellm/about/
+    replaces: [OpenRouter]
+    replaces_note:
+      OpenRouter: { en: "with your own provider keys", fr: "avec vos propres clés de fournisseurs" }
+    icon: { file: icons/litellm.png, source: "https://github.com/BerriAI/litellm/blob/main/litellm/proxy/logo_monogram.png" }
+    platforms: [windows, macos, linux, web]
+    badges: [ecosystem, ai-docs, teams]
+    gates:
+      g1_portability: { pass: true, proof: https://docs.litellm.ai/docs/proxy/db_info, note: "Keys, teams, users, budgets, models and request logs sit in your own PostgreSQL database, with a public schema; the rest is a config.yaml file." }
+      g2_sovereignty: { pass: true, proof: https://docs.litellm.ai/docs/proxy/local_quick_start, note: "Runs on your own computer or server; a local mode needs no Docker and no database." }
+      g3a_build: { pass: true, proof: https://github.com/BerriAI/litellm/blob/main/LICENSE, note: MIT outside the enterprise folder. }
+      g3b_earn: { pass: true, proof: https://github.com/BerriAI/litellm/blob/main/LICENSE, note: MIT allows commercial use outside the enterprise folder. }
+      g4_programmable: { pass: true, via: [api, cli], proof: https://docs.litellm.ai/docs/proxy/model_management, note: "Management API: POST /model/new, GET /model/info, PATCH /model/{model_id}/update and POST /model/delete; keys have the same calls." }
+      g5_alive: { pass: true, last_release: 2026-12-29, proof: https://github.com/BerriAI/litellm/releases }
+    checked: 2027-01-02
+
+  - name: Bifrost
+    url: https://www.getmaxim.ai/bifrost
+    category: gateways
+    description:
+      en: A fast gateway on your own computer or server that gives your apps and coding agents one address for many AI providers.
+      fr: Une passerelle rapide, sur votre ordinateur ou votre serveur, qui donne à vos applications et à vos agents de code une seule adresse pour de nombreux fournisseurs d'IA.
+    licence: Apache-2.0
+    open_source: true
+    repo: maximhq/bifrost
+    replaces: [OpenRouter]
+    replaces_note:
+      OpenRouter: { en: "with your own provider keys", fr: "avec vos propres clés de fournisseurs" }
+    icon: { file: icons/bifrost.png, source: "https://github.com/maximhq/bifrost/blob/dev/docs/favicon.png" }
+    platforms: [windows, macos, linux, web]
+    badges: [ecosystem, ai-docs]
+    gates:
+      g1_portability: { pass: true, proof: https://docs.getbifrost.ai/quickstart/gateway/setting-up, note: "Settings and request logs are SQLite files (config.db and logs.db) in a folder you choose, plus an optional config.json." }
+      g2_sovereignty: { pass: true, proof: https://docs.getbifrost.ai/quickstart/gateway/setting-up, note: "Runs on your own computer or server with one npx or Docker command. No password by default: set one before you open it to a network." }
+      g3a_build: { pass: true, proof: https://github.com/maximhq/bifrost/blob/dev/LICENSE }
+      g3b_earn: { pass: true, proof: https://github.com/maximhq/bifrost/blob/dev/LICENSE, note: Apache-2.0 allows commercial use. }
+      g4_programmable: { pass: true, via: [api], proof: https://docs.getbifrost.ai/features/governance/virtual-keys, note: "REST API to create, read, update and delete virtual keys, teams and customers." }
+      g5_alive: { pass: true, last_release: 2026-12-28, proof: https://github.com/maximhq/bifrost/releases }
+    checked: 2027-01-02
+
+  - name: EasyCLIProxyAPI
+    url: https://github.com/router-for-me/EasyCLIProxyAPI
+    category: gateways
+    description:
+      en: Desktop app that gives your coding agents one local address for all your AI accounts; use an API key for Claude, because Anthropic does not allow Claude plan logins in third-party apps.
+      fr: Application de bureau qui donne à vos agents de code une seule adresse locale pour tous vos comptes IA; utilisez une clé API pour Claude, car Anthropic n'autorise pas la connexion d'un abonnement Claude dans une application tierce.
+    licence: MIT
+    open_source: true
+    repo: router-for-me/EasyCLIProxyAPI
+    icon: { file: icons/easycliproxyapi.png, source: "https://github.com/router-for-me/EasyCLIProxyAPI/blob/main/public/icon-192.png" }
+    platforms: [windows, macos, linux, web]
+    badges: [ecosystem, multilingual]
+    gates:
+      g1_portability: { pass: true, proof: https://github.com/router-for-me/CLIProxyAPI/blob/main/docs/management-api-v8.md, note: "The built-in CLIProxyAPI returns the whole configuration as YAML and lets you download each credential file; usage history is a local SQLite file." }
+      g2_sovereignty: { pass: true, proof: "https://github.com/router-for-me/EasyCLIProxyAPI#readme", note: "Runs on your own computer, or on your own server with Docker. Check each AI provider's terms before you connect a subscription; Anthropic's are at https://code.claude.com/docs/en/legal-and-compliance." }
+      g3a_build: { pass: true, proof: https://github.com/router-for-me/EasyCLIProxyAPI/blob/main/LICENSE }
+      g3b_earn: { pass: true, proof: https://github.com/router-for-me/EasyCLIProxyAPI/blob/main/LICENSE, note: MIT allows commercial use. }
+      g4_programmable: { pass: true, via: [api], proof: https://github.com/router-for-me/CLIProxyAPI/blob/main/docs/management-api-v8.md, note: "Management API with GET, PUT, PATCH and DELETE on every setting, and list, upload, edit and delete for credentials." }
+      g5_alive: { pass: true, last_release: 2026-12-31, proof: https://github.com/router-for-me/EasyCLIProxyAPI/releases }
+    checked: 2027-01-02
   - name: pendpost
     url: https://pendpost.com
     category: publishing
